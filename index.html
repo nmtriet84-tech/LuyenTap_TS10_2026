@@ -249,7 +249,20 @@
 
         .options.one-col { grid-template-columns: 1fr; }
         .option-label { font-weight: 700; }
-        .answer-line { margin-top: 4px; }
+        .answer-line {
+            display: flex;
+            align-items: flex-end;
+            gap: 6px;
+            margin-top: 4px;
+            white-space: nowrap;
+        }
+
+        .answer-blank {
+            flex: 1;
+            min-width: 0;
+            border-bottom: 1px dotted #111;
+            height: 0.9em;
+        }
         .page-num {
             position: absolute;
             bottom: 8mm;
