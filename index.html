@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TS10 English Exam Generator</title>
+    <style>
+        :root {
+            --primary: #1d4ed8;
+            --primary-dark: #1e40af;
+            --bg: #f7f7f8;
+            --surface: #ffffff;
+            --text: #111827;
+            --muted: #5b6472;
+            --border: #d7dce3;
+            --print-font-size: 11pt;
+        }
+
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .toolbar {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 12px 16px;
+            background: rgba(255, 255, 255, 0.94);
+            border-bottom: 1px solid var(--border);
+            box-shadow: 0 6px 18px rgba(17, 24, 39, 0.08);
+        }
+
+        .brand {
+            font-weight: 700;
+            color: var(--primary);
+            margin-right: 8px;
+            white-space: nowrap;
+        }
+
+        label {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        input, select {
+            height: 34px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            background: #fff;
+            padding: 0 10px;
+            font-size: 14px;
+        }
+
+        input[type="checkbox"] {
+            width: 14px;
+            height: 14px;
+            padding: 0;
+            margin: 0;
+        }
+
+        #examCode { width: 84px; }
+
+        .btn {
+            height: 34px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 0 12px;
+            background: #fff;
+            color: var(--text);
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            border-color: var(--primary);
+            background: var(--primary);
+            color: #fff;
+        }
+
+        .btn:hover { background: #eef2ff; }
+        .btn-primary:hover { background: var(--primary-dark); }
+
+        .filter-panel {
+            flex-basis: 100%;
+            display: grid;
+            grid-template-columns: minmax(260px, 1fr) minmax(320px, 2fr);
+            gap: 10px;
+            max-width: 1120px;
+            width: 100%;
+        }
+
+        details.filter-box {
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: #fff;
+            padding: 8px 10px;
+        }
+
+        details.filter-box summary {
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .check-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 6px 12px;
+            margin-top: 8px;
+        }
+
+        .check-grid label {
+            justify-content: flex-start;
+            color: var(--text);
+            line-height: 1.25;
+        }
+
+        .filter-actions {
+            margin-top: 8px;
+            display: flex;
+            gap: 6px;
+        }
+
+        .btn-small {
+            height: 26px;
+            padding: 0 8px;
+            font-size: 12px;
+        }
+
+        #output {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 18px;
+            padding: 24px 0 48px;
+        }
+
+        .empty-state {
+            margin-top: 64px;
+            color: var(--muted);
+            font-style: italic;
+        }
+
+        .a4-page {
+            width: 210mm;
+            min-height: 297mm;
+            position: relative;
+            background: var(--surface);
+            padding: 12mm 12mm 15mm;
+            color: #000;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.10);
+            font-family: "Times New Roman", Times, serif;
+            font-size: var(--print-font-size);
+            line-height: 1.34;
+        }
+
+        .exam-header {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 14px;
+            font-size: 0.92em;
+            margin-bottom: 12px;
+        }
+
+        .exam-title {
+            text-align: center;
+            font-weight: 700;
+            font-size: 1.18em;
+            margin: 12px 0 10px;
+        }
+
+        .candidate-line {
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+            margin: 8px 0 12px;
+            font-size: 0.95em;
+        }
+
+        .section-main {
+            text-align: center;
+            font-weight: 700;
+            margin: 14px 0 8px;
+        }
+
+        .exam-content.two-column {
+            column-count: 2;
+            column-gap: 10mm;
+            column-rule: 1px solid #ddd;
+        }
+
+        .exam-content.two-column .full-width {
+            break-inside: avoid;
+            column-span: all;
+        }
+
+        .section-part {
+            margin: 12px 0 6px;
+            font-weight: 700;
+        }
+
+        .instruction {
+            font-weight: 400;
+            font-style: italic;
+        }
+
+        .passage {
+            border: 1px solid #111;
+            padding: 8px 10px;
+            margin: 7px 0 10px;
+            text-align: justify;
+        }
+
+        .passage p {
+            margin: 0 0 8px;
+        }
+
+        .passage p:last-child {
+            margin-bottom: 0;
+        }
+
+        .question {
+            margin: 8px 0;
+            page-break-inside: avoid;
+            break-inside: avoid;
+            overflow-wrap: anywhere;
+        }
+
+        .options {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3px 14px;
+            margin-top: 3px;
+        }
+
+        .options.one-col { grid-template-columns: 1fr; }
+        .option-label { font-weight: 700; }
+        .answer-line { margin-top: 4px; }
+        .page-num {
+            position: absolute;
+            bottom: 8mm;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-size: 9pt;
+        }
+
+        .answer-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 6px 10px;
+            margin-top: 10px;
+        }
+
+        .answer-item {
+            border-bottom: 1px solid #ddd;
+            padding: 3px 0;
+        }
+
+        @media print {
+            @page { size: A4; margin: 0; }
+            body { background: #fff; }
+            .toolbar { display: none; }
+            #output { display: block; padding: 0; }
+            .a4-page {
+                width: 210mm;
+                height: 297mm;
+                min-height: 297mm;
+                margin: 0;
+                box-shadow: none;
+                page-break-after: always;
+                break-after: page;
+                overflow: hidden;
+            }
+
+            .a4-page:last-child {
+                page-break-after: auto;
+                break-after: auto;
+            }
+        }
+
+        @media (max-width: 760px) {
+            .filter-panel { grid-template-columns: 1fr; }
+            .toolbar { justify-content: flex-start; }
+        }
+    </style>
+</head>
+<body>
+    <div class="toolbar">
+        <div class="brand">TS10 Exam</div>
+        <label>Mã đề <input type="text" id="examCode" value="101"></label>
+        <label>Cỡ chữ
+            <select id="fontSize">
+                <option value="10pt">10pt</option>
+                <option value="11pt" selected>11pt</option>
+                <option value="12pt">12pt</option>
+            </select>
+        </label>
+        <button class="btn btn-primary" onclick="buildExam()">Tạo đề</button>
+        <button class="btn" onclick="window.print()">In PDF</button>
+        <button class="btn" id="exportDocxBtn">Xuất Word</button>
+        <div class="filter-panel">
+            <details class="filter-box">
+                <summary>Phần 1: Chủ đề Reading</summary>
+                <div class="filter-actions">
+                    <button class="btn btn-small" type="button" onclick="setChecks('readingTopic', true)">Chọn hết</button>
+                    <button class="btn btn-small" type="button" onclick="setChecks('readingTopic', false)">Bỏ hết</button>
+                </div>
+                <div class="check-grid" id="readingTopicFilters"></div>
+            </details>
+            <details class="filter-box">
+                <summary>Phần 2: Điểm Grammar</summary>
+                <div class="filter-actions">
+                    <button class="btn btn-small" type="button" onclick="setChecks('grammarCategory', true)">Chọn hết</button>
+                    <button class="btn btn-small" type="button" onclick="setChecks('grammarCategory', false)">Bỏ hết</button>
+                </div>
+                <div class="check-grid" id="grammarCategoryFilters"></div>
+            </details>
+        </div>
+    </div>
+
+    <main id="output">
+        <div class="empty-state">Nhấn "Tạo đề" để sinh đề 42 câu từ ngân hàng DOCX.</div>
+    </main>
+
+    <script src="lib/docx.js"></script>
+    <script src="lib/FileSaver.js"></script>
+    <script src="engine.js"></script>
+</body>
+</html>

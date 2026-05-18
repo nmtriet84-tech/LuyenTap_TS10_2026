@@ -1,0 +1,2282 @@
+[
+  {
+    "id": "READ_1_1",
+    "topic": "Topic 1: Life – Past & Present",
+    "topicNumber": "1",
+    "title": "Bài 1.1",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The differences between past and present life in a hometown.",
+          "The difficulties of farming in the past.",
+          "How modern technology has ruined village life.",
+          "The younger generation's love for smartphones."
+        ],
+        "answer": 0,
+        "id": "READ_1_1_Q01"
+      },
+      {
+        "question": "The word \"drastically\" in the first paragraph is closest in meaning to:",
+        "options": [
+          "significantly",
+          "slightly",
+          "slowly",
+          "negatively"
+        ],
+        "answer": 0,
+        "id": "READ_1_1_Q02"
+      },
+      {
+        "question": "What does the word \"They\" in the first paragraph refer to?",
+        "options": [
+          "People in the past",
+          "Fifty years",
+          "Modern technologies",
+          "Traditional stories"
+        ],
+        "answer": 0,
+        "id": "READ_1_1_Q03"
+      },
+      {
+        "question": "According to the context of the first paragraph, why did people rely on gathering around a radio or listening to elders for entertainment?",
+        "options": [
+          "Because they lacked electricity and modern entertainment devices like TVs.",
+          "Because it was a mandatory tradition in the village.",
+          "Because they didn't like watching television.",
+          "Because they were too tired from manual farming."
+        ],
+        "answer": 0,
+        "id": "READ_1_1_Q04"
+      },
+      {
+        "question": "The phrase \"primary mode of transportation\" in the second paragraph implies that motorbikes are:",
+        "options": [
+          "The most common way people travel around nowadays.",
+          "The only vehicles allowed in the hometown.",
+          "The cheapest vehicles available for families.",
+          "The vehicles used strictly for farming purposes."
+        ],
+        "answer": 0,
+        "id": "READ_1_1_Q05"
+      },
+      {
+        "question": "Based on the passage, what can be inferred about the attitude of the younger generation towards the present life?",
+        "options": [
+          "They are positive and enjoy the benefits of modern changes.",
+          "They prefer the peaceful and quiet days of the past.",
+          "They find modern life too complicated and tiring.",
+          "They feel isolated because of too much technology."
+        ],
+        "answer": 0,
+        "id": "READ_1_1_Q06"
+      }
+    ],
+    "passage": "Life in my hometown has changed drastically over the past fifty years. In the past, people lived a much simpler life. They mostly relied on manual farming and had very limited access to modern technology. Communication was incredibly slow; villagers often had to walk for miles just to deliver a short message to their relatives. At night, entertainment consisted of gathering around a small radio or listening to the elders tell traditional stories, as there was no electricity or television.\n\nNowadays, the situation is completely different. With the introduction of the internet and smartphones, staying in touch with people who live far away is easier and faster than ever. Most families own smart TVs, and motorbikes have replaced walking as the primary mode of transportation. Although some older people sometimes wish they could return to the peaceful, quiet days of the past, the younger generation truly appreciates the convenience, connectivity, and endless opportunities that modern life brings.",
+    "passageHtml": "<p>Life in my hometown has changed <strong>drastically</strong> over the past fifty years. In the past, people lived a much simpler life. <strong>They</strong> mostly relied on manual farming and had very limited access to modern technology. Communication was incredibly slow; villagers often had to walk for miles just to deliver a short message to their relatives. At night, entertainment consisted of gathering around a small radio or listening to the elders tell traditional stories, as there was no electricity or television.</p><p>Nowadays, the situation is completely different. With the introduction of the internet and smartphones, staying in touch with people who live far away is easier and faster than ever. Most families own smart TVs, and motorbikes have replaced walking as the primary mode of transportation. Although some older people sometimes wish they could return to the peaceful, quiet days of the past, the younger generation truly appreciates the convenience, connectivity, and endless opportunities that modern life brings.</p>"
+  },
+  {
+    "id": "READ_1_2",
+    "topic": "Topic 1: Life – Past & Present",
+    "topicNumber": "1",
+    "title": "Bài 1.2",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage? (Câu hỏi ngữ cảnh/ý chính)",
+        "options": [
+          "The importance of a balanced diet, exercise, and sleep for a healthy lifestyle.",
+          "The reasons why fast food is very popular among modern teenagers.",
+          "How to use medicine to treat health issues like obesity and heart disease.",
+          "The negative effects of spending too much time staring at screens."
+        ],
+        "answer": 0,
+        "id": "READ_1_2_Q01"
+      },
+      {
+        "question": "The word \"Consuming\" in the first paragraph is closest in meaning to: (Câu hỏi nghĩa của từ trong ngữ cảnh)",
+        "options": [
+          "Eating or drinking",
+          "Throwing away",
+          "Buying cheaply",
+          "Looking at"
+        ],
+        "answer": 0,
+        "id": "READ_1_2_Q02"
+      },
+      {
+        "question": "According to the passage, why do many teenagers struggle to maintain a balanced diet? (Câu hỏi hiểu chi tiết ngữ cảnh)",
+        "options": [
+          "Because fast food is very convenient for them.",
+          "Because they do not like the taste of fresh fruits and vegetables.",
+          "Because their parents often force them to eat junk food.",
+          "Because whole grains are too expensive for them to buy."
+        ],
+        "answer": 0,
+        "id": "READ_1_2_Q03"
+      },
+      {
+        "question": "The word \"alleviate\" in the second paragraph is closest in meaning to: (Câu hỏi nghĩa của từ trong ngữ cảnh)",
+        "options": [
+          "reduce",
+          "increase",
+          "create",
+          "ignore"
+        ],
+        "answer": 0,
+        "id": "READ_1_2_Q04"
+      },
+      {
+        "question": "What is mentioned as a benefit of regular physical activity besides strengthening muscles? (Câu hỏi hiểu chi tiết ngữ cảnh)",
+        "options": [
+          "It helps people relieve stress.",
+          "It allows teenagers to stare at screens for a longer time.",
+          "It completely replaces the need for eight hours of sleep.",
+          "It makes teenagers crave more junk food."
+        ],
+        "answer": 0,
+        "id": "READ_1_2_Q05"
+      },
+      {
+        "question": "Based on the passage, what can be inferred about sleep? (Câu hỏi suy luận từ ngữ cảnh)",
+        "options": [
+          "A lack of sleep prevents the body from recovering properly.",
+          "Getting less than eight hours of sleep is normal and healthy for teenagers.",
+          "Teenagers can stay active all day without needing much rest at night.",
+          "Sleeping is less important than exercising and eating a balanced diet."
+        ],
+        "answer": 0,
+        "id": "READ_1_2_Q06"
+      }
+    ],
+    "passage": "Living a healthy lifestyle is becoming increasingly important in today’s fast-paced world. Many teenagers nowadays struggle to maintain a balanced diet due to the convenience of fast food. Consuming too much junk food can lead to serious health issues, such as obesity and heart disease. Therefore, nutritionists strongly recommend eating plenty of fresh fruits, vegetables, and whole grains to provide the body with essential vitamins.\n\nIn addition to a healthy diet, regular physical activity is crucial. Instead of spending hours staring at screens, young people should engage in outdoor sports or exercise routines. It is proven that regular workouts not only strengthen the muscles but also help alleviate stress. Getting enough sleep is another vital factor; without at least eight hours of rest per night, the body cannot recover properly. Ultimately, adopting these healthy habits early in life ensures a better and more active future.",
+    "passageHtml": "<p>Living a healthy lifestyle is becoming increasingly important in today’s fast-paced world. Many teenagers nowadays struggle to maintain a balanced diet due to the convenience of fast food. <strong>Consuming</strong> too much junk food can lead to serious health issues, such as obesity and heart disease. Therefore, nutritionists strongly recommend eating plenty of fresh fruits, vegetables, and whole grains to provide the body with essential vitamins.</p><p>In addition to a healthy diet, regular physical activity is crucial. Instead of spending hours staring at screens, young people should engage in outdoor sports or exercise routines. It is proven that regular workouts not only strengthen the muscles but also help <strong>alleviate</strong> stress. Getting enough sleep is another vital factor; without at least eight hours of rest per night, the body cannot recover properly. Ultimately, adopting these healthy habits early in life ensures a better and more active future.</p>"
+  },
+  {
+    "id": "READ_1_3",
+    "topic": "Topic 1: Life – Past & Present",
+    "topicNumber": "1",
+    "title": "Bài 1.3: Life – Past & Present (Chủ đề: Giáo dục xưa và nay)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The changes in education and schooling from the past to the present.",
+          "Why walking to school is better for students' health.",
+          "The reasons why traditional chalkboards are still the best tool.",
+          "How to fix a broken projector in a modern classroom."
+        ],
+        "answer": 0,
+        "id": "READ_1_3_Q01"
+      },
+      {
+        "question": "What does the word \"They\" in the first paragraph refer to?",
+        "options": [
+          "Children in rural areas.",
+          "Printed textbooks.",
+          "Teachers' lectures.",
+          "Simple chalkboards."
+        ],
+        "answer": 0,
+        "id": "READ_1_3_Q02"
+      },
+      {
+        "question": "The word \"interactive\" in the second paragraph is closest in meaning to:",
+        "options": [
+          "allowing two-way communication between the user and the system.",
+          "extremely boring and difficult to use.",
+          "completely useless for studying.",
+          "made entirely of traditional paper."
+        ],
+        "answer": 0,
+        "id": "READ_1_3_Q03"
+      },
+      {
+        "question": "According to the passage, why did children in the past have a hard time going to school?",
+        "options": [
+          "Because they often had to walk long distances regardless of the weather.",
+          "Because they did not like their strict teachers.",
+          "Because school buses were too expensive for them to afford.",
+          "Because they preferred staying at home to use the internet."
+        ],
+        "answer": 0,
+        "id": "READ_1_3_Q04"
+      },
+      {
+        "question": "The phrase \"rote memorization\" in the first paragraph implies:",
+        "options": [
+          "learning something by repeating it many times without necessarily understanding it.",
+          "learning through playing fun games on smartboards.",
+          "studying with the help of online platforms.",
+          "traveling a long distance to memorize the road."
+        ],
+        "answer": 0,
+        "id": "READ_1_3_Q05"
+      },
+      {
+        "question": "Based on the passage, what can be inferred about modern students?",
+        "options": [
+          "They have access to more convenient and engaging learning tools than in the past.",
+          "They memorize information better than students in the past.",
+          "They do not need to read any textbooks anymore.",
+          "They prefer the strict learning environment of traditional schools."
+        ],
+        "answer": 0,
+        "id": "READ_1_3_Q06"
+      }
+    ],
+    "passage": "Education has transformed significantly over the last few decades. In the past, schools were mostly equipped with simple chalkboards, and students had to rely entirely on printed textbooks and teachers' lectures. Children in rural areas often had to walk long distances to reach their classrooms, regardless of the weather. They faced a strict learning environment where rote memorization was heavily emphasized.\n\nToday, the modern classroom looks completely different. Schools are now equipped with smartboards, projectors, and internet access. Instead of just reading textbooks, students can engage with interactive software and online platforms. Furthermore, the introduction of school buses has made traveling to school much safer and easier. While the core purpose of education remains the same, the methods and tools have clearly evolved to make learning more engaging.",
+    "passageHtml": "<p>Education has transformed significantly over the last few decades. In the past, schools were mostly equipped with simple chalkboards, and students had to rely entirely on printed textbooks and teachers&#x27; lectures. Children in rural areas often had to walk long distances to reach their classrooms, regardless of the weather. <strong>They</strong> faced a strict learning environment where rote memorization was heavily emphasized.</p><p>Today, the modern classroom looks completely different. Schools are now equipped with smartboards, projectors, and internet access. Instead of just reading textbooks, students can engage with <strong>interactive</strong> software and online platforms. Furthermore, the introduction of school buses has made traveling to school much safer and easier. While the core purpose of education remains the same, the methods and tools have clearly evolved to make learning more engaging.</p>"
+  },
+  {
+    "id": "READ_1_4",
+    "topic": "Topic 1: Life – Past & Present",
+    "topicNumber": "1",
+    "title": "Bài 1.4: Life – Past & Present (Chủ đề: Nghề nghiệp và Sản xuất)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The shift from traditional handcrafts to modern factory production.",
+          "Why making pottery is the most difficult job in the world.",
+          "How to build modern machinery for factories.",
+          "The history of how younger generations moved to big cities."
+        ],
+        "answer": 0,
+        "id": "READ_1_4_Q01"
+      },
+      {
+        "question": "What does the word \"them\" in the first paragraph refer to?",
+        "options": [
+          "handmade items",
+          "traditional crafts",
+          "many villages",
+          "immense skills"
+        ],
+        "answer": 0,
+        "id": "READ_1_4_Q02"
+      },
+      {
+        "question": "The word \"mass-produced\" in the second paragraph is closest in meaning to:",
+        "options": [
+          "made in large quantities using machinery.",
+          "crafted slowly by skilled artisans.",
+          "sold at very high prices in local markets.",
+          "completely destroyed by industrialization."
+        ],
+        "answer": 0,
+        "id": "READ_1_4_Q03"
+      },
+      {
+        "question": "According to the passage, what was special about the items made in the past?",
+        "options": [
+          "Each item was unique and valued for its durability.",
+          "They were produced at incredible speeds by machines.",
+          "They were much cheaper than today's goods.",
+          "They were only made by younger generations."
+        ],
+        "answer": 0,
+        "id": "READ_1_4_Q04"
+      },
+      {
+        "question": "The word \"fading\" in the passage implies:",
+        "options": [
+          "slowly disappearing or losing importance.",
+          "growing larger and stronger.",
+          "becoming the most popular choice for teenagers.",
+          "moving from the city back to the village."
+        ],
+        "answer": 0,
+        "id": "READ_1_4_Q05"
+      },
+      {
+        "question": "What can be inferred about the impact of modern production?",
+        "options": [
+          "While it provides cheaper and accessible goods, it threatens cultural heritage.",
+          "It helps traditional artisans sell more handmade products.",
+          "It forces all younger generations to learn traditional crafts.",
+          "It has completely eliminated the need for people to work."
+        ],
+        "answer": 0,
+        "id": "READ_1_4_Q06"
+      }
+    ],
+    "passage": "A few generations ago, many villages in the country were known for their traditional crafts. Artisans would spend hours, or even days, creating beautiful objects by hand. Whether it was weaving baskets, making pottery, or sewing clothes, the process required immense skill and patience. Because these items were handmade, each one was unique, and people valued them highly for their durability and cultural significance.\n\nAs time progressed, the rise of industrialization brought massive changes. Factories equipped with modern machinery began to produce goods at incredible speeds. Today, most of the items we use daily are mass-produced, making them much cheaper and easily accessible. However, as younger generations move to big cities to seek modern jobs, traditional crafts are slowly fading away. Many people now worry that a valuable part of their cultural heritage might be lost forever.",
+    "passageHtml": "<p>A few generations ago, many villages in the country were known for their traditional crafts. Artisans would spend hours, or even days, creating beautiful objects by hand. Whether it was weaving baskets, making pottery, or sewing clothes, the process required immense skill and patience. Because these items were handmade, each one was unique, and people valued <strong>them</strong> highly for their durability and cultural significance.</p><p>As time progressed, the rise of industrialization brought massive changes. Factories equipped with modern machinery began to produce goods at incredible speeds. Today, most of the items we use daily are <strong>mass-produced</strong>, making them much cheaper and easily accessible. However, as younger generations move to big cities to seek modern jobs, traditional crafts are slowly fading away. Many people now worry that a valuable part of their cultural heritage might be lost forever.</p>"
+  },
+  {
+    "id": "READ_1_5",
+    "topic": "Topic 1: Life – Past & Present",
+    "topicNumber": "1",
+    "title": "Bài 1.5: Life – Past & Present (Chủ đề: Cộng đồng và Giao tiếp xã hội)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The difference in community life and social interaction between past and present.",
+          "The types of video games people play indoors today.",
+          "How to build a strong apartment building for modern living.",
+          "Why families should only gather on porches during warm summer evenings."
+        ],
+        "answer": 0,
+        "id": "READ_1_5_Q01"
+      },
+      {
+        "question": "What does the word \"their\" in the second paragraph refer to?",
+        "options": [
+          "People living today.",
+          "Friends across the globe.",
+          "Televisions and video games.",
+          "Extended family members."
+        ],
+        "answer": 0,
+        "id": "READ_1_5_Q02"
+      },
+      {
+        "question": "The word \"close-knit\" in the first paragraph is closest in meaning to:",
+        "options": [
+          "having strong relationships and caring for each other.",
+          "feeling very angry and isolated.",
+          "completely separated by high walls.",
+          "using technology to communicate."
+        ],
+        "answer": 0,
+        "id": "READ_1_5_Q03"
+      },
+      {
+        "question": "How did people in the past usually interact with each other in the evenings?",
+        "options": [
+          "By gathering outdoors to share stories and watch children play.",
+          "By playing video games with friends across the globe.",
+          "By retreating into their homes and shutting the doors.",
+          "By watching television in their private rooms."
+        ],
+        "answer": 0,
+        "id": "READ_1_5_Q04"
+      },
+      {
+        "question": "The word \"retreat\" in the passage implies:",
+        "options": [
+          "to go to a quiet, private, or safe place.",
+          "to attack neighbors verbally.",
+          "to invite a lot of people to a party.",
+          "to walk a long distance to work."
+        ],
+        "answer": 0,
+        "id": "READ_1_5_Q05"
+      },
+      {
+        "question": "Based on the passage, what is a paradox (nghịch lý) of modern life?",
+        "options": [
+          "Despite having technology to connect globally, people are often disconnected from their immediate neighbors.",
+          "People work shorter hours but have less time for entertainment.",
+          "Families have more children but less space to play outdoors.",
+          "Indoor entertainment is boring, yet everyone uses it constantly."
+        ],
+        "answer": 0,
+        "id": "READ_1_5_Q06"
+      }
+    ],
+    "passage": "Community life has experienced a dramatic shift over the years. In the old days, neighborhoods were very close-knit. People knew almost everyone on their street and often treated their neighbors like extended family. On warm summer evenings, families would gather on their porches or in courtyards to share stories, exchange news, and watch the children play together outdoors. Mutual support was a natural part of everyday life.\n\nIn contrast, modern lifestyles have become much more private. After a long day of work, people tend to retreat into their homes and shut the doors. Entertainment is now largely indoor and individualistic, thanks to televisions, video games, and social media. Although technology allows us to connect with friends across the globe, it is not uncommon for people today to live in an apartment building for years without ever knowing their next-door neighbors' names.",
+    "passageHtml": "<p>Community life has experienced a dramatic shift over the years. In the old days, neighborhoods were very <strong>close-knit</strong>. People knew almost everyone on their street and often treated their neighbors like extended family. On warm summer evenings, families would gather on their porches or in courtyards to share stories, exchange news, and watch the children play together outdoors. Mutual support was a natural part of everyday life.</p><p>In contrast, modern lifestyles have become much more private. After a long day of work, people tend to retreat into their homes and shut the doors. Entertainment is now largely indoor and individualistic, thanks to televisions, video games, and social media. Although technology allows us to connect with friends across the globe, it is not uncommon for people today to live in an apartment building for years without ever knowing <strong>their</strong> next-door neighbors&#x27; names.</p>"
+  },
+  {
+    "id": "READ_2_1",
+    "topic": "Topic 2: Healthy living",
+    "topicNumber": "2",
+    "title": "Bài 2.1",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The importance of hydration, sleep, and stress management for a healthy lifestyle.",
+          "The reasons why teenagers should drink sugary drinks every day.",
+          "How to get better grades in schoolwork by staying awake all night.",
+          "The negative effects of drinking too much water on the skin."
+        ],
+        "answer": 0,
+        "id": "READ_2_1_Q01"
+      },
+      {
+        "question": "What does the word \"This\" in the passage refer to?",
+        "options": [
+          "The rest period of eight to ten hours of sleep.",
+          "The consumption of sugary drinks.",
+          "The pressure from schoolwork.",
+          "The glowing skin from hydration."
+        ],
+        "answer": 0,
+        "id": "READ_2_1_Q02"
+      },
+      {
+        "question": "The word \"beneficial\" in the passage is closest in meaning to:",
+        "options": [
+          "helpful and advantageous",
+          "harmful and dangerous",
+          "difficult and stressful",
+          "slow and unimportant"
+        ],
+        "answer": 0,
+        "id": "READ_2_1_Q03"
+      },
+      {
+        "question": "According to the passage, why is drinking enough water important?",
+        "options": [
+          "It helps the body function properly and keeps the skin glowing.",
+          "It provides teenagers with eight to ten hours of energy.",
+          "It helps students avoid doing their schoolwork.",
+          "It makes teenagers crave more sugary drinks."
+        ],
+        "answer": 0,
+        "id": "READ_2_1_Q04"
+      },
+      {
+        "question": "The phrase \"negatively impact\" in the passage implies:",
+        "options": [
+          "to have a bad effect on something",
+          "to improve something significantly",
+          "to have no effect at all",
+          "to create a positive change"
+        ],
+        "answer": 0,
+        "id": "READ_2_1_Q05"
+      },
+      {
+        "question": "Based on the passage, what can be inferred about mental well-being?",
+        "options": [
+          "Taking time to relax helps students cope with the pressure of schoolwork.",
+          "Teenagers should ignore their stress and focus only on studying.",
+          "Physical health is the only factor that affects a student's energy.",
+          "Mindfulness practices increase the stress levels of young people."
+        ],
+        "answer": 0,
+        "id": "READ_2_1_Q06"
+      }
+    ],
+    "passage": "Maintaining a healthy lifestyle involves more than just eating the right foods; it also requires taking care of your body and mind. One essential habit is staying hydrated. Drinking enough water every day helps your body function properly and keeps your skin glowing. In contrast, consuming too many sugary drinks can negatively impact your overall health. Another vital aspect is getting adequate sleep. Teenagers, in particular, need about eight to ten hours of sleep each night to recharge their energy. This rest period is crucial for brain development and focus. Moreover, managing stress is equally important. Many young people experience pressure from schoolwork, so taking time to relax or practicing mindfulness can significantly improve their mental well-being. By adopting these beneficial habits, students can enjoy a more energetic and productive life.",
+    "passageHtml": "<p>Maintaining a healthy lifestyle involves more than just eating the right foods; it also requires taking care of your body and mind. One essential habit is staying hydrated. Drinking enough water every day helps your body function properly and keeps your skin glowing. In contrast, consuming too many sugary drinks can negatively impact your overall health. Another vital aspect is getting adequate sleep. Teenagers, in particular, need about eight to ten hours of sleep each night to recharge their energy. <strong>This</strong> rest period is crucial for brain development and focus. Moreover, managing stress is equally important. Many young people experience pressure from schoolwork, so taking time to relax or practicing mindfulness can significantly improve their mental well-being. By adopting these <strong>beneficial</strong> habits, students can enjoy a more energetic and productive life.</p>"
+  },
+  {
+    "id": "READ_2_2",
+    "topic": "Topic 2: Healthy living",
+    "topicNumber": "2",
+    "title": "Bài 2.2: Healthy Living (Chủ đề: Dinh dưỡng và Bữa ăn gia đình)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The benefits of a balanced diet and home-cooked meals over fast food.",
+          "Why teenagers should eat more fast food to save time.",
+          "The secret recipe to make delicious processed snacks at home.",
+          "How artificial preservatives give people more energy."
+        ],
+        "answer": 0,
+        "id": "READ_2_2_Q01"
+      },
+      {
+        "question": "What does the word \"They\" in the passage refer to?",
+        "options": [
+          "fast food and processed snacks",
+          "modern lifestyles",
+          "vegetables and fruits",
+          "many teenagers"
+        ],
+        "answer": 0,
+        "id": "READ_2_2_Q02"
+      },
+      {
+        "question": "The word \"vital\" in the passage is closest in meaning to:",
+        "options": [
+          "extremely important and necessary",
+          "slightly interesting",
+          "very dangerous",
+          "completely useless"
+        ],
+        "answer": 0,
+        "id": "READ_2_2_Q03"
+      },
+      {
+        "question": "According to the passage, why are home-cooked meals recommended?",
+        "options": [
+          "Because you can control the ingredients to maintain a nutritious diet.",
+          "Because they always taste better than processed snacks.",
+          "Because teenagers have a lot of free time to cook.",
+          "Because artificial preservatives are easily found at home."
+        ],
+        "answer": 0,
+        "id": "READ_2_2_Q04"
+      },
+      {
+        "question": "The word \"consuming\" in the passage implies:",
+        "options": [
+          "eating or drinking something",
+          "throwing something away",
+          "looking at something carefully",
+          "buying something from a store"
+        ],
+        "answer": 0,
+        "id": "READ_2_2_Q05"
+      },
+      {
+        "question": "Based on the passage, what can be inferred about eating habits?",
+        "options": [
+          "Making healthy food choices is crucial for teenagers' long-term health and energy.",
+          "Fast food is the best option for people who want to lose weight.",
+          "Eating vegetables is only necessary for older people.",
+          "Home-cooked meals are usually high in sugar and unhealthy fats."
+        ],
+        "answer": 0,
+        "id": "READ_2_2_Q06"
+      }
+    ],
+    "passage": "A healthy diet is the foundation of a strong body. However, modern lifestyles have led many teenagers to rely on fast food and processed snacks. They are often high in sugar, unhealthy fats, and artificial preservatives. While these foods might taste delicious and save time, consuming them regularly can lead to weight gain and a lack of energy. Nutritionists argue that it is vital for adolescents to eat balanced meals that include a variety of vegetables, fruits, and lean proteins. One of the best ways to ensure this is by eating home-cooked meals. When you cook at home, you have full control over the ingredients, making it easier to maintain a nutritious and wholesome diet.",
+    "passageHtml": "<p>A healthy diet is the foundation of a strong body. However, modern lifestyles have led many teenagers to rely on fast food and processed snacks. <strong>They</strong> are often high in sugar, unhealthy fats, and artificial preservatives. While these foods might taste delicious and save time, consuming them regularly can lead to weight gain and a lack of energy. Nutritionists argue that it is <strong>vital</strong> for adolescents to eat balanced meals that include a variety of vegetables, fruits, and lean proteins. One of the best ways to ensure this is by eating home-cooked meals. When you cook at home, you have full control over the ingredients, making it easier to maintain a nutritious and wholesome diet.</p>"
+  },
+  {
+    "id": "READ_2_3",
+    "topic": "Topic 2: Healthy living",
+    "topicNumber": "2",
+    "title": "Bài 2.3: Healthy Living (Chủ đề: Sức khỏe tinh thần và Thời gian sử dụng màn hình)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The negative effects of excessive screen time and the need for a digital detox.",
+          "How to use smartphones to improve sleep quality.",
+          "The reasons why schools should provide tablets for all students.",
+          "The history of how social media became popular among teenagers."
+        ],
+        "answer": 0,
+        "id": "READ_2_3_Q01"
+      },
+      {
+        "question": "What does the word \"deprivation\" in the passage mean?",
+        "options": [
+          "a lack of something that is necessary",
+          "an excessive amount of something",
+          "a new type of digital device",
+          "a feeling of happiness and joy"
+        ],
+        "answer": 0,
+        "id": "READ_2_3_Q02"
+      },
+      {
+        "question": "According to the text, how does blue light affect sleep?",
+        "options": [
+          "It tricks the brain into thinking it is daytime, making it hard to relax.",
+          "It helps the brain shut down and fall asleep faster.",
+          "It makes students want to study more during the night.",
+          "It cures anxiety and loneliness immediately."
+        ],
+        "answer": 0,
+        "id": "READ_2_3_Q03"
+      },
+      {
+        "question": "The word \"exhausted\" in the passage is closest in meaning to:",
+        "options": [
+          "extremely tired",
+          "highly energetic",
+          "very confused",
+          "completely relaxed"
+        ],
+        "answer": 0,
+        "id": "READ_2_3_Q04"
+      },
+      {
+        "question": "What is a \"digital detox\" as described in the passage?",
+        "options": [
+          "A period when you put away devices to engage in offline activities.",
+          "A software application used to clean a smartphone.",
+          "A type of medicine taken to cure sleep problems.",
+          "A social media challenge to stay online for 24 hours."
+        ],
+        "answer": 0,
+        "id": "READ_2_3_Q05"
+      },
+      {
+        "question": "What can be inferred about the impact of social media?",
+        "options": [
+          "It can harm teenagers' mental well-being if used excessively.",
+          "It is the only way for teenagers to concentrate in class.",
+          "It always makes students feel happy and connected.",
+          "It completely replaces the need for sleep."
+        ],
+        "answer": 0,
+        "id": "READ_2_3_Q06"
+      }
+    ],
+    "passage": "In the digital era, smartphones and tablets are everywhere. While these devices are incredibly useful, excessive screen time is becoming a major threat to teenagers' health. Staring at screens for too long, especially before bedtime, can cause severe sleep deprivation. The blue light emitted by screens tricks the brain into thinking it is still daytime, making it hard to fall asleep. Without enough rest, students often feel exhausted and struggle to concentrate in class. Furthermore, spending too much time on social media can negatively affect mental health, leading to feelings of anxiety or loneliness. Therefore, experts highly recommend a digital detox—setting specific times to put away devices and engage in offline hobbies.",
+    "passageHtml": "<p>In the digital era, smartphones and tablets are everywhere. While these devices are incredibly useful, excessive screen time is becoming a major threat to teenagers&#x27; health. Staring at screens for too long, especially before bedtime, can cause severe sleep <strong>deprivation</strong>. The blue light emitted by screens tricks the brain into thinking it is still daytime, making it hard to fall asleep. Without enough rest, students often feel exhausted and struggle to concentrate in class. Furthermore, spending too much time on social media can negatively affect mental health, leading to feelings of anxiety or loneliness. Therefore, experts highly recommend a digital <strong>detox</strong>—setting specific times to put away devices and engage in offline hobbies.</p>"
+  },
+  {
+    "id": "READ_2_4",
+    "topic": "Topic 2: Healthy living",
+    "topicNumber": "2",
+    "title": "Bài 2.4: Healthy Living (Chủ đề: Vận động thể chất)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The importance of regular physical activity and how to add it to daily life.",
+          "The reasons why video games are better than playing sports outside.",
+          "How to become a professional basketball player.",
+          "The history of gym memberships for teenagers."
+        ],
+        "answer": 0,
+        "id": "READ_2_4_Q01"
+      },
+      {
+        "question": "The word \"sedentary\" in the passage is closest in meaning to:",
+        "options": [
+          "involving a lot of sitting and little exercise",
+          "involving a lot of heavy lifting",
+          "filled with outdoor sports and activities",
+          "focusing entirely on eating healthy food"
+        ],
+        "answer": 0,
+        "id": "READ_2_4_Q02"
+      },
+      {
+        "question": "What does the word \"It\" in the passage refer to?",
+        "options": [
+          "getting sixty minutes of exercise every day",
+          "sitting indoors playing video games",
+          "a sedentary lifestyle",
+          "a major contributor to health issues"
+        ],
+        "answer": 0,
+        "id": "READ_2_4_Q03"
+      },
+      {
+        "question": "According to the doctors in the text, how much exercise do teenagers need daily?",
+        "options": [
+          "At least sixty minutes of moderate to vigorous exercise.",
+          "About ten minutes of simple activities.",
+          "Exactly five hours of heavy weightlifting.",
+          "Less than twenty minutes of walking."
+        ],
+        "answer": 0,
+        "id": "READ_2_4_Q04"
+      },
+      {
+        "question": "The word \"integrating\" in the passage implies:",
+        "options": [
+          "bringing something into a routine so it becomes a part of it",
+          "removing something completely from a schedule",
+          "complaining about a difficult task",
+          "ignoring advice from doctors"
+        ],
+        "answer": 0,
+        "id": "READ_2_4_Q05"
+      },
+      {
+        "question": "What can be inferred about staying active?",
+        "options": [
+          "You don't need formal gym training to stay healthy if you move regularly.",
+          "Only people who go to the gym can improve their cardiovascular health.",
+          "Walking the dog is not considered a physical activity.",
+          "Video games are a good way to build stronger bones."
+        ],
+        "answer": 0,
+        "id": "READ_2_4_Q06"
+      }
+    ],
+    "passage": "Physical activity is a crucial component of healthy living, yet many young people lead a largely sedentary lifestyle. Instead of playing sports outside, they prefer sitting indoors playing video games or watching movies. This lack of movement is a major contributor to health issues like obesity and weak muscles. Doctors emphasize that teenagers need at least sixty minutes of moderate to vigorous exercise every day. It does not necessarily mean going to the gym; simple activities like cycling to school, walking the dog, or playing a friendly game of basketball can make a huge difference. By integrating more movement into their daily routines, students can improve their cardiovascular health, boost their mood, and build stronger bones.",
+    "passageHtml": "<p>Physical activity is a crucial component of healthy living, yet many young people lead a largely <strong>sedentary</strong> lifestyle. Instead of playing sports outside, they prefer sitting indoors playing video games or watching movies. This lack of movement is a major contributor to health issues like obesity and weak muscles. Doctors emphasize that teenagers need at least sixty minutes of moderate to vigorous exercise every day. <strong>It</strong> does not necessarily mean going to the gym; simple activities like cycling to school, walking the dog, or playing a friendly game of basketball can make a huge difference. By integrating more movement into their daily routines, students can improve their cardiovascular health, boost their mood, and build stronger bones.</p>"
+  },
+  {
+    "id": "READ_2_5",
+    "topic": "Topic 2: Healthy living",
+    "topicNumber": "2",
+    "title": "Bài 2.5: Healthy Living (Chủ đề: Vệ sinh cá nhân và Phòng bệnh)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The role of personal hygiene in preventing diseases and maintaining health.",
+          "Why public transport is too dangerous to use nowadays.",
+          "The chemical ingredients used in making soap and toothpaste.",
+          "How to cure infectious diseases using medicine."
+        ],
+        "answer": 0,
+        "id": "READ_2_5_Q01"
+      },
+      {
+        "question": "The word \"infectious\" in the passage is closest in meaning to:",
+        "options": [
+          "able to be passed easily from one person to another",
+          "completely harmless and safe",
+          "difficult to understand or see",
+          "very expensive to treat"
+        ],
+        "answer": 0,
+        "id": "READ_2_5_Q02"
+      },
+      {
+        "question": "What does the word \"These\" in the passage refer to?",
+        "options": [
+          "small daily practices like washing hands and brushing teeth",
+          "infectious diseases and germs",
+          "doorknobs, keyboards, and public transport",
+          "painful cavities and sicknesses"
+        ],
+        "answer": 0,
+        "id": "READ_2_5_Q03"
+      },
+      {
+        "question": "According to the text, how do germs usually enter our bodies?",
+        "options": [
+          "By touching our faces after touching contaminated surfaces.",
+          "By drinking too much clean water.",
+          "By brushing and flossing our teeth twice a day.",
+          "By washing our hands with soap."
+        ],
+        "answer": 0,
+        "id": "READ_2_5_Q04"
+      },
+      {
+        "question": "The word \"frequently\" in the passage implies:",
+        "options": [
+          "often and regularly",
+          "rarely and slowly",
+          "once in a lifetime",
+          "only when feeling sick"
+        ],
+        "answer": 0,
+        "id": "READ_2_5_Q05"
+      },
+      {
+        "question": "What can be inferred about personal hygiene from the passage?",
+        "options": [
+          "Small, simple habits are very powerful in protecting our overall health.",
+          "Dental hygiene is less important than washing hands.",
+          "Only doctors need to worry about touching doorknobs and keyboards.",
+          "Soap is ineffective against germs found on public transport."
+        ],
+        "answer": 0,
+        "id": "READ_2_5_Q06"
+      }
+    ],
+    "passage": "When discussing healthy living, personal hygiene is often overlooked, but it is one of the most effective ways to prevent illness. Simple habits, such as washing hands with soap and water, can stop the spread of infectious diseases. Germs are everywhere—on doorknobs, keyboards, and public transport. When we touch our faces after coming into contact with these surfaces, we risk getting sick. Therefore, washing hands frequently, especially before meals and after using the restroom, is critical. Furthermore, maintaining good dental hygiene by brushing and flossing twice a day not only keeps a smile bright but also prevents painful cavities. These small daily practices build a strong defense for the body, ensuring a healthier and more comfortable life.",
+    "passageHtml": "<p>When discussing healthy living, personal hygiene is often overlooked, but it is one of the most effective ways to prevent illness. Simple habits, such as washing hands with soap and water, can stop the spread of <strong>infectious</strong> diseases. Germs are everywhere—on doorknobs, keyboards, and public transport. When we touch our faces after coming into contact with these surfaces, we risk getting sick. Therefore, washing hands frequently, especially before meals and after using the restroom, is critical. Furthermore, maintaining good dental hygiene by brushing and flossing twice a day not only keeps a smile bright but also prevents painful cavities. <strong>These</strong> small daily practices build a strong defense for the body, ensuring a healthier and more comfortable life.</p>"
+  },
+  {
+    "id": "READ_3_1",
+    "topic": "Topic 3: English around the world",
+    "topicNumber": "3",
+    "title": "Bài 3.1",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The importance and benefits of learning English as a global language.",
+          "The history of how English became popular.",
+          "Why business is only done in English.",
+          "The negative effects of learning a new language."
+        ],
+        "answer": 0,
+        "id": "READ_3_1_Q01"
+      },
+      {
+        "question": "What does the word \"it\" in the first paragraph refer to?",
+        "options": [
+          "English",
+          "Knowledge",
+          "Global language",
+          "Communication"
+        ],
+        "answer": 0,
+        "id": "READ_3_1_Q02"
+      },
+      {
+        "question": "The word \"consistent\" in the passage is closest in meaning to:",
+        "options": [
+          "steady and continuous",
+          "rare and quick",
+          "lazy and slow",
+          "sudden and brief"
+        ],
+        "answer": 0,
+        "id": "READ_3_1_Q03"
+      },
+      {
+        "question": "According to the context, why do multinational companies require strong English skills?",
+        "options": [
+          "To interact with global partners effectively.",
+          "To make their employees work longer hours.",
+          "To test if the employees are smart enough.",
+          "To force people to travel around the world."
+        ],
+        "answer": 0,
+        "id": "READ_3_1_Q04"
+      },
+      {
+        "question": "The word \"numerous\" in the passage implies:",
+        "options": [
+          "many",
+          "few",
+          "zero",
+          "exactly ten"
+        ],
+        "answer": 0,
+        "id": "READ_3_1_Q05"
+      },
+      {
+        "question": "Based on the passage, what can be inferred about the author's attitude towards learning English?",
+        "options": [
+          "Positive about the benefits of mastering English.",
+          "Discouraging people from learning languages.",
+          "Angry at the difficulties of learning English.",
+          "Indifferent to language learning."
+        ],
+        "answer": 0,
+        "id": "READ_3_1_Q06"
+      }
+    ],
+    "passage": "English is recognized as a global language, playing a crucial role in international communication. People from different countries use it to connect, do business, and share knowledge. Being fluent in English opens up numerous opportunities, both academically and professionally. Many multinational companies require employees to have strong English skills to interact with global partners. However, learning a new language can be challenging. It requires consistent practice, dedication, and patience. Despite the difficulties, the rewards of mastering English are undeniable, giving learners a significant advantage in today's interconnected world.",
+    "passageHtml": "<p>English is recognized as a global language, playing a crucial role in international communication. People from different countries use <strong>it</strong> to connect, do business, and share knowledge. Being fluent in English opens up numerous opportunities, both academically and professionally. Many multinational companies require employees to have strong English skills to interact with global partners. However, learning a new language can be challenging. It requires <strong>consistent</strong> practice, dedication, and patience. Despite the difficulties, the rewards of mastering English are undeniable, giving learners a significant advantage in today&#x27;s interconnected world.</p>"
+  },
+  {
+    "id": "READ_3_2",
+    "topic": "Topic 3: English around the world",
+    "topicNumber": "3",
+    "title": "Bài 3.2: English around the world (Chủ đề: Sự đa dạng của tiếng Anh)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The differences between varieties of English and how they enrich the language.",
+          "Why American English is completely different from British English.",
+          "The reasons why learners should only study grammar rules perfectly.",
+          "How to build a pavement in London and a sidewalk in New York."
+        ],
+        "answer": 0,
+        "id": "READ_3_2_Q01"
+      },
+      {
+        "question": "What does the word \"These\" in the passage refer to?",
+        "options": [
+          "The noticeable differences in vocabulary and pronunciation.",
+          "Grammar rules for the most part.",
+          "Speakers from different countries.",
+          "London and New York."
+        ],
+        "answer": 0,
+        "id": "READ_3_2_Q02"
+      },
+      {
+        "question": "The word \"essential\" in the passage is closest in meaning to:",
+        "options": [
+          "absolutely necessary and important",
+          "slightly confusing",
+          "completely impossible",
+          "easily ignored"
+        ],
+        "answer": 0,
+        "id": "READ_3_2_Q03"
+      },
+      {
+        "question": "According to the passage, what is an example of a vocabulary difference?",
+        "options": [
+          "British people use \"pavement\" while Americans use \"sidewalk\".",
+          "British people use \"sidewalk\" while Americans use \"pavement\".",
+          "British people speak faster than Americans.",
+          "Americans use more grammar rules than British people."
+        ],
+        "answer": 0,
+        "id": "READ_3_2_Q04"
+      },
+      {
+        "question": "The word \"noticeable\" in the passage implies:",
+        "options": [
+          "easy to see or recognize",
+          "very difficult to understand",
+          "hidden from the learners",
+          "exactly the same everywhere"
+        ],
+        "answer": 0,
+        "id": "READ_3_2_Q05"
+      },
+      {
+        "question": "Based on the passage, what can be inferred about learning English?",
+        "options": [
+          "Understanding different words for the same thing makes learning English more interesting.",
+          "Learners must speak with a perfect American accent to be understood.",
+          "British English and American English are so different that speakers cannot communicate.",
+          "Vocabulary is less important than having perfect grammar."
+        ],
+        "answer": 0,
+        "id": "READ_3_2_Q06"
+      }
+    ],
+    "passage": "English is spoken as a first language in many countries, but it is not exactly the same everywhere. The most well-known varieties are British English and American English. While they share the same grammar rules for the most part, there are noticeable differences in vocabulary and pronunciation. For example, a person in London might walk on the \"pavement\", whereas someone in New York walks on the \"sidewalk\". Despite these variations, speakers from different countries can usually understand each other without much difficulty. These differences actually make the language richer and more fascinating for learners. Emphasizing communication over perfection is essential for mastering any language.",
+    "passageHtml": "<p>English is spoken as a first language in many countries, but it is not exactly the same everywhere. The most well-known varieties are British English and American English. While they share the same grammar rules for the most part, there are noticeable differences in vocabulary and pronunciation. For example, a person in London might walk on the &quot;pavement&quot;, whereas someone in New York walks on the &quot;sidewalk&quot;. Despite these variations, speakers from different countries can usually understand each other without much difficulty. <strong>These</strong> differences actually make the language richer and more fascinating for learners. Emphasizing communication over perfection is <strong>essential</strong> for mastering any language.</p>"
+  },
+  {
+    "id": "READ_3_3",
+    "topic": "Topic 3: English around the world",
+    "topicNumber": "3",
+    "title": "Bài 3.3: English around the world (Chủ đề: Tiếng Anh là ngôn ngữ chung)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The role of English as a common global language and how it connects different people.",
+          "The history of how Japanese and German languages were created.",
+          "Why native English speakers are the only ones who can attend conferences.",
+          "The negative effects of adopting new words from other cultures."
+        ],
+        "answer": 0,
+        "id": "READ_3_3_Q01"
+      },
+      {
+        "question": "What does the word \"they\" in the passage refer to?",
+        "options": [
+          "A Japanese businessperson and a German engineer.",
+          "People who speak different native languages.",
+          "International conferences, science, and aviation.",
+          "Native speakers and non-native speakers globally."
+        ],
+        "answer": 0,
+        "id": "READ_3_3_Q02"
+      },
+      {
+        "question": "The word \"evolving\" in the passage is closest in meaning to:",
+        "options": [
+          "developing and changing gradually over time",
+          "staying exactly the same forever",
+          "disappearing quickly from the world",
+          "becoming impossible to learn"
+        ],
+        "answer": 0,
+        "id": "READ_3_3_Q03"
+      },
+      {
+        "question": "Why do a Japanese businessperson and a German engineer use English according to the text?",
+        "options": [
+          "Because it serves as a common language for them to collaborate.",
+          "Because it is the only language they learned in primary school.",
+          "Because their native languages are not allowed in business.",
+          "Because they both want to become native speakers."
+        ],
+        "answer": 0,
+        "id": "READ_3_3_Q04"
+      },
+      {
+        "question": "The word \"outnumber\" in the passage implies:",
+        "options": [
+          "to be greater in number than someone or something else",
+          "to be much less in number",
+          "to fight against someone else",
+          "to count numbers in a foreign language"
+        ],
+        "answer": 0,
+        "id": "READ_3_3_Q05"
+      },
+      {
+        "question": "What can be inferred about the English language today?",
+        "options": [
+          "English is heavily influenced by many different cultures because it is used globally.",
+          "English is only spoken by native speakers in modern times.",
+          "Aviation and science have stopped using English recently.",
+          "The English language has not changed at all in the last hundred years."
+        ],
+        "answer": 0,
+        "id": "READ_3_3_Q06"
+      }
+    ],
+    "passage": "In places where people speak different native languages, English often serves as a \"lingua franca\"—a common language used for communication. For instance, if a Japanese businessperson and a German engineer need to collaborate on a project, they will likely communicate in English. This phenomenon is not limited to business; it also applies to international conferences, science, and aviation. As a result, non-native speakers actually outnumber native speakers globally. This widespread use means that the language is constantly evolving, adopting new words and phrases from various cultures.",
+    "passageHtml": "<p>In places where people speak different native languages, English often serves as a &quot;lingua franca&quot;—a common language used for communication. For instance, if a Japanese businessperson and a German engineer need to collaborate on a project, <strong>they</strong> will likely communicate in English. This phenomenon is not limited to business; it also applies to international conferences, science, and aviation. As a result, non-native speakers actually outnumber native speakers globally. This widespread use means that the language is constantly <strong>evolving</strong>, adopting new words and phrases from various cultures.</p>"
+  },
+  {
+    "id": "READ_3_4",
+    "topic": "Topic 3: English around the world",
+    "topicNumber": "3",
+    "title": "Bài 3.4: English around the world (Chủ đề: Phương pháp học tiếng Anh hiệu quả)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "Effective methods for learning English, especially by surrounding oneself with the language.",
+          "The reasons why traditional grammar lessons are completely useless.",
+          "How to write a successful English podcast for students.",
+          "Why making mistakes should be punished in the classroom."
+        ],
+        "answer": 0,
+        "id": "READ_3_4_Q01"
+      },
+      {
+        "question": "What does the word \"It\" in the passage refer to?",
+        "options": [
+          "Surrounding oneself with the language and speaking with foreigners.",
+          "A natural part of the learning process.",
+          "A traditional grammar lesson.",
+          "Building confidence and improving fluency."
+        ],
+        "answer": 0,
+        "id": "READ_3_4_Q02"
+      },
+      {
+        "question": "The word \"immersion\" in the passage is closest in meaning to:",
+        "options": [
+          "the process of being completely involved or surrounded by a language",
+          "the act of memorizing grammar rules from a textbook",
+          "the fear of speaking with foreign people",
+          "the habit of watching movies with subtitles in your native language"
+        ],
+        "answer": 0,
+        "id": "READ_3_4_Q03"
+      },
+      {
+        "question": "What is considered a natural part of the learning process according to the text?",
+        "options": [
+          "Making mistakes while practicing the language.",
+          "Only watching movies in your native language.",
+          "Staying strictly inside your comfort zone.",
+          "Refusing to speak with any foreigners."
+        ],
+        "answer": 0,
+        "id": "READ_3_4_Q04"
+      },
+      {
+        "question": "The word \"significantly\" in the passage implies:",
+        "options": [
+          "in a way that is large or important enough to be noticed",
+          "in a very slow and unimportant manner",
+          "in a way that causes a lot of damage",
+          "in a very quiet and shy way"
+        ],
+        "answer": 0,
+        "id": "READ_3_4_Q05"
+      },
+      {
+        "question": "Based on the passage, what can be inferred about becoming fluent in English?",
+        "options": [
+          "Relying only on traditional grammar books is not enough to achieve fluency.",
+          "Listening to podcasts is a waste of time for millions of students.",
+          "You can only learn English if you never make a single mistake.",
+          "Stepping out of your comfort zone will make you forget English quickly."
+        ],
+        "answer": 0,
+        "id": "READ_3_4_Q06"
+      }
+    ],
+    "passage": "With English being a global language, millions of students are looking for the best ways to learn it effectively. While traditional grammar lessons are important, language experts suggest that immersion is one of the most powerful methods. This means surrounding oneself with the language as much as possible. Students can listen to English podcasts, watch movies without subtitles, and try speaking with foreigners. It requires stepping out of one's comfort zone, but making mistakes is a natural part of the learning process. By practicing daily, learners can build confidence and improve their fluency significantly.",
+    "passageHtml": "<p>With English being a global language, millions of students are looking for the best ways to learn it effectively. While traditional grammar lessons are important, language experts suggest that <strong>immersion</strong> is one of the most powerful methods. This means surrounding oneself with the language as much as possible. Students can listen to English podcasts, watch movies without subtitles, and try speaking with foreigners. <strong>It</strong> requires stepping out of one&#x27;s comfort zone, but making mistakes is a natural part of the learning process. By practicing daily, learners can build confidence and improve their fluency significantly.</p>"
+  },
+  {
+    "id": "READ_3_5",
+    "topic": "Topic 3: English around the world",
+    "topicNumber": "3",
+    "title": "Bài 3.5: English around the world (Chủ đề: Tiếng Anh trong Internet và Công nghệ)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The dominance of English on the internet and how technology helps young people learn it.",
+          "Why traditional classrooms are no longer needed for teaching anything.",
+          "The negative impacts of online gaming on teenagers' slang vocabulary.",
+          "How to create new software programs using coding languages."
+        ],
+        "answer": 0,
+        "id": "READ_3_5_Q01"
+      },
+      {
+        "question": "What does the word \"This\" in the passage refer to?",
+        "options": [
+          "The constant exposure to English through digital platforms like gaming and social media.",
+          "The latest research or technological advancements.",
+          "A vast majority of websites and coding languages.",
+          "A traditional classroom setting."
+        ],
+        "answer": 0,
+        "id": "READ_3_5_Q02"
+      },
+      {
+        "question": "The word \"mandatory\" in the passage is closest in meaning to:",
+        "options": [
+          "required by rules or extremely necessary",
+          "completely optional or a matter of choice",
+          "very entertaining and fun",
+          "very difficult and confusing"
+        ],
+        "answer": 0,
+        "id": "READ_3_5_Q03"
+      },
+      {
+        "question": "Why is understanding English important for professionals according to the passage?",
+        "options": [
+          "Because most websites, software programs, and latest research are in English.",
+          "Because professionals need to play online games every day.",
+          "Because they are forced to use slang and informal expressions at work.",
+          "Because coding languages are written in their native languages."
+        ],
+        "answer": 0,
+        "id": "READ_3_5_Q04"
+      },
+      {
+        "question": "The word \"cemented\" in the passage implies:",
+        "options": [
+          "made an idea, relationship, or position stronger and more certain",
+          "completely destroyed or ruined something",
+          "built a real wall out of concrete and stones",
+          "ignored an important technological advancement"
+        ],
+        "answer": 0,
+        "id": "READ_3_5_Q05"
+      },
+      {
+        "question": "What can be inferred from the passage about learning English today?",
+        "options": [
+          "Technology and the internet make learning English more natural and accessible for young people.",
+          "Teenagers can only learn English by reading the latest scientific research.",
+          "Social media has made it impossible for young people to interact properly.",
+          "Coding languages are too difficult for students to understand."
+        ],
+        "answer": 0,
+        "id": "READ_3_5_Q06"
+      }
+    ],
+    "passage": "The rise of the internet has further cemented English as the dominant global language. A vast majority of websites, software programs, and coding languages are written in English. For students and professionals looking to access the latest research or technological advancements, understanding English is often mandatory. Furthermore, online gaming and social media connect young people from all continents, allowing them to interact in real-time. Through these digital platforms, teenagers naturally pick up slang and informal expressions. This constant exposure helps them learn the language much faster than they would in a traditional classroom.",
+    "passageHtml": "<p>The rise of the internet has further cemented English as the dominant global language. A vast majority of websites, software programs, and coding languages are written in English. For students and professionals looking to access the latest research or technological advancements, understanding English is often <strong>mandatory</strong>. Furthermore, online gaming and social media connect young people from all continents, allowing them to interact in real-time. Through these digital platforms, teenagers naturally pick up slang and informal expressions. <strong>This</strong> constant exposure helps them learn the language much faster than they would in a traditional classroom.</p>"
+  },
+  {
+    "id": "READ_4_1",
+    "topic": "Topic 4: Tourism",
+    "topicNumber": "4",
+    "title": "Bài 4.1",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The positive and negative impacts of tourism.",
+          "How to build more hotels for tourists.",
+          "The reasons why tourists spend a lot of money.",
+          "Why tourism should be completely banned."
+        ],
+        "answer": 0,
+        "id": "READ_4_1_Q01"
+      },
+      {
+        "question": "What does the word \"they\" in the passage refer to?",
+        "options": [
+          "tourists",
+          "residents",
+          "hotels",
+          "nations"
+        ],
+        "answer": 0,
+        "id": "READ_4_1_Q02"
+      },
+      {
+        "question": "The word \"sustainable\" in the passage is closest in meaning to:",
+        "options": [
+          "able to be maintained without harming the environment",
+          "extremely expensive and luxurious",
+          "causing severe damage to local habitats",
+          "lasting for only a very short time"
+        ],
+        "answer": 0,
+        "id": "READ_4_1_Q03"
+      },
+      {
+        "question": "How does tourism benefit the local economy according to the passage?",
+        "options": [
+          "By creating jobs through tourists' spending.",
+          "By destroying natural habitats.",
+          "By causing environmental pollution.",
+          "By reducing the number of local services."
+        ],
+        "answer": 0,
+        "id": "READ_4_1_Q04"
+      },
+      {
+        "question": "The word \"influx\" in the passage implies:",
+        "options": [
+          "a large number of people arriving at the same time",
+          "a sudden lack of money in the economy",
+          "a small group of local residents",
+          "a peaceful cultural exchange"
+        ],
+        "answer": 0,
+        "id": "READ_4_1_Q05"
+      },
+      {
+        "question": "What solution is inferred from the passage to balance economy and nature?",
+        "options": [
+          "Sustainable tourism is needed to protect the environment while keeping economic benefits.",
+          "Governments should stop all cultural exchanges immediately.",
+          "Tourists should not be allowed to spend money on food.",
+          "Environmental pollution is unavoidable and should be ignored."
+        ],
+        "answer": 0,
+        "id": "READ_4_1_Q06"
+      }
+    ],
+    "passage": "Tourism has become a major industry in many countries, providing a massive boost to the economy. When tourists visit a destination, they spend money on hotels, food, and local services, which creates jobs for the residents. Furthermore, tourism helps promote cultural exchange and understanding between different nations. However, there are also negative impacts. A massive influx of visitors can lead to environmental pollution and the destruction of natural habitats. Therefore, it is essential for governments to promote sustainable tourism to protect these places for future generations.",
+    "passageHtml": "<p>Tourism has become a major industry in many countries, providing a massive boost to the economy. When tourists visit a destination, <strong>they</strong> spend money on hotels, food, and local services, which creates jobs for the residents. Furthermore, tourism helps promote cultural exchange and understanding between different nations. However, there are also negative impacts. A massive influx of visitors can lead to environmental pollution and the destruction of natural habitats. Therefore, it is essential for governments to promote <strong>sustainable</strong> tourism to protect these places for future generations.</p>"
+  },
+  {
+    "id": "READ_4_2",
+    "topic": "Topic 4: Tourism",
+    "topicNumber": "4",
+    "title": "Bài 4.2: Tourism (Chủ đề: Du lịch sinh thái)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The benefits and purpose of ecotourism in protecting nature.",
+          "Why mass tourism is the best way to travel.",
+          "The history of building large hotels in natural areas.",
+          "How carbon footprints help the environment grow."
+        ],
+        "answer": 0,
+        "id": "READ_4_2_Q01"
+      },
+      {
+        "question": "What does the word \"This\" in the passage refer to?",
+        "options": [
+          "Ecotourism / This type of travel",
+          "Mass tourism",
+          "Carbon footprint",
+          "Biodiversity"
+        ],
+        "answer": 0,
+        "id": "READ_4_2_Q02"
+      },
+      {
+        "question": "The word \"crucial\" in the passage is closest in meaning to:",
+        "options": [
+          "extremely important and necessary",
+          "completely useless and silly",
+          "slightly bad for nature",
+          "very expensive to afford"
+        ],
+        "answer": 0,
+        "id": "READ_4_2_Q03"
+      },
+      {
+        "question": "According to the text, how does ecotourism differ from mass tourism?",
+        "options": [
+          "It minimizes carbon footprints and protects wildlife.",
+          "It brings millions of people to destroy nature.",
+          "It focuses on building massive resorts.",
+          "It takes funds away from conservation efforts."
+        ],
+        "answer": 0,
+        "id": "READ_4_2_Q04"
+      },
+      {
+        "question": "The word \"minimizes\" in the passage implies:",
+        "options": [
+          "reduces something to the lowest possible level",
+          "increases something heavily",
+          "ignores something completely",
+          "supports something loudly"
+        ],
+        "answer": 0,
+        "id": "READ_4_2_Q05"
+      },
+      {
+        "question": "What can be inferred about ecotourism from the passage?",
+        "options": [
+          "It successfully balances human enjoyment of nature with environmental conservation.",
+          "It is only suitable for professional scientists.",
+          "It causes animals to lose their natural habitats.",
+          "It creates more pollution than any other type of tourism."
+        ],
+        "answer": 0,
+        "id": "READ_4_2_Q06"
+      }
+    ],
+    "passage": "Ecotourism is becoming increasingly popular worldwide. It focuses on visiting natural areas without harming the environment. Tourists learn about local ecosystems and support local communities. Unlike mass tourism, ecotourism minimizes carbon footprints and protects wildlife. It also provides funds for conservation efforts. This type of travel is crucial for protecting biodiversity while still allowing people to enjoy the beauty of nature. By choosing ecotourism, travelers are making a positive impact on the planet.",
+    "passageHtml": "<p>Ecotourism is becoming increasingly popular worldwide. It focuses on visiting natural areas without harming the environment. Tourists learn about local ecosystems and support local communities. Unlike mass tourism, ecotourism minimizes carbon footprints and protects wildlife. It also provides funds for conservation efforts. <strong>This</strong> type of travel is <strong>crucial</strong> for protecting biodiversity while still allowing people to enjoy the beauty of nature. By choosing ecotourism, travelers are making a positive impact on the planet.</p>"
+  },
+  {
+    "id": "READ_4_3",
+    "topic": "Topic 4: Tourism",
+    "topicNumber": "4",
+    "title": "Bài 4.3: Tourism (Chủ đề: Du lịch văn hóa)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "Exploring cultural tourism and its positive economic impact on local heritage.",
+          "Why authentic food is the only reason people travel.",
+          "How to build ancient cities in modern times.",
+          "The negative effects of indigenous villages on tourists."
+        ],
+        "answer": 0,
+        "id": "READ_4_3_Q01"
+      },
+      {
+        "question": "What does the word \"they\" in the passage refer to?",
+        "options": [
+          "these activities",
+          "cultural tourists",
+          "ancient cities",
+          "local artisans"
+        ],
+        "answer": 0,
+        "id": "READ_4_3_Q02"
+      },
+      {
+        "question": "The word \"respectful\" in the passage is closest in meaning to:",
+        "options": [
+          "showing politeness and care for others' feelings or traditions",
+          "being rude and noisy in public places",
+          "feeling tired and completely bored",
+          "ignoring the rules of the destination"
+        ],
+        "answer": 0,
+        "id": "READ_4_3_Q03"
+      },
+      {
+        "question": "What is one way tourists support local preservation according to the passage?",
+        "options": [
+          "By buying handmade crafts and providing income for artisans.",
+          "By destroying traditional festivals.",
+          "By demanding changes to the local customs.",
+          "By eating only fast food instead of authentic meals."
+        ],
+        "answer": 0,
+        "id": "READ_4_3_Q04"
+      },
+      {
+        "question": "The word \"immerse\" in the passage implies:",
+        "options": [
+          "to involve oneself deeply in a particular activity or environment",
+          "to swim in a very cold and deep river",
+          "to ignore everything happening around them",
+          "to complain about the different lifestyle"
+        ],
+        "answer": 0,
+        "id": "READ_4_3_Q05"
+      },
+      {
+        "question": "What can be inferred about travelers' behavior?",
+        "options": [
+          "Being polite and understanding local customs is essential to avoid offending locals.",
+          "Tourists can act however they want because they pay money.",
+          "Cultural tourism is only meant for older people.",
+          "Visiting ancient cities is always an offensive act."
+        ],
+        "answer": 0,
+        "id": "READ_4_3_Q06"
+      }
+    ],
+    "passage": "Cultural tourism allows travelers to experience the lifestyle, history, and art of a destination. When visiting ancient cities or indigenous villages, tourists immerse themselves in local traditions. They try authentic foods, attend traditional festivals, and buy handmade crafts. These activities help preserve cultural heritage because they provide income for local artisans. However, visitors must be respectful of the local customs to avoid causing offense, as some behaviors might be acceptable in their home country but not at the destination.",
+    "passageHtml": "<p>Cultural tourism allows travelers to experience the lifestyle, history, and art of a destination. When visiting ancient cities or indigenous villages, tourists immerse themselves in local traditions. They try authentic foods, attend traditional festivals, and buy handmade crafts. These activities help preserve cultural heritage because <strong>they</strong> provide income for local artisans. However, visitors must be <strong>respectful</strong> of the local customs to avoid causing offense, as some behaviors might be acceptable in their home country but not at the destination.</p>"
+  },
+  {
+    "id": "READ_4_4",
+    "topic": "Topic 4: Tourism",
+    "topicNumber": "4",
+    "title": "Bài 4.4: Tourism (Chủ đề: Ảnh hưởng của du lịch đại trà)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The negative impacts of mass tourism and the solutions to manage them.",
+          "Why governments want to make cities even more crowded.",
+          "The benefits of noise pollution for local residents.",
+          "How to travel for free during the busy peak seasons."
+        ],
+        "answer": 0,
+        "id": "READ_4_4_Q01"
+      },
+      {
+        "question": "What does the word \"their\" in the passage refer to?",
+        "options": [
+          "some governments",
+          "the visitors",
+          "local infrastructure",
+          "daily lives"
+        ],
+        "answer": 0,
+        "id": "READ_4_4_Q02"
+      },
+      {
+        "question": "The word \"urgent\" in the passage is closest in meaning to:",
+        "options": [
+          "requiring immediate action or attention",
+          "very slow and completely relaxed",
+          "completely unnecessary and optional",
+          "easily forgotten by the public"
+        ],
+        "answer": 0,
+        "id": "READ_4_4_Q03"
+      },
+      {
+        "question": "According to the text, what is one problem caused by overcrowding?",
+        "options": [
+          "It puts enormous pressure on local transportation and water supply.",
+          "It makes the cities cleaner and quieter than before.",
+          "It lowers the cost of maintaining the local cities.",
+          "It completely stops the economic growth of the country."
+        ],
+        "answer": 0,
+        "id": "READ_4_4_Q04"
+      },
+      {
+        "question": "The word \"excessive\" in the passage implies:",
+        "options": [
+          "more than is necessary, normal, or desirable",
+          "very little and completely harmless",
+          "helpful, positive, and polite",
+          "perfectly balanced and beautiful"
+        ],
+        "answer": 0,
+        "id": "READ_4_4_Q05"
+      },
+      {
+        "question": "What can be inferred about the future of famous tourist destinations?",
+        "options": [
+          "They might be severely damaged or unlivable if visitor numbers are not controlled.",
+          "They will always remain beautiful and clean despite the overcrowding.",
+          "Residents will learn to enjoy having more litter in their streets.",
+          "Governments will eventually drop all fees to encourage more mass tourism."
+        ],
+        "answer": 0,
+        "id": "READ_4_4_Q06"
+      }
+    ],
+    "passage": "While tourism brings economic growth, mass tourism can cause severe problems for popular destinations. During peak seasons, famous cities are often overcrowded. The sudden increase in population puts enormous pressure on local infrastructure, such as transportation and water supply. Furthermore, excessive littering and noise pollution can ruin the daily lives of residents. To solve these issues, some governments have started limiting the number of visitors and charging extra fees to maintain their cities. Sustainable travel practices are urgent to save these beloved locations.",
+    "passageHtml": "<p>While tourism brings economic growth, mass tourism can cause severe problems for popular destinations. During peak seasons, famous cities are often overcrowded. The sudden increase in population puts enormous pressure on local infrastructure, such as transportation and water supply. Furthermore, excessive littering and noise pollution can ruin the daily lives of residents. To solve these issues, some governments have started limiting the number of visitors and charging extra fees to maintain <strong>their</strong> cities. Sustainable travel practices are <strong>urgent</strong> to save these beloved locations.</p>"
+  },
+  {
+    "id": "READ_4_5",
+    "topic": "Topic 4: Tourism",
+    "topicNumber": "4",
+    "title": "Bài 4.5: Tourism (Chủ đề: Du lịch vũ trụ)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The development of space tourism and its potential future for travelers.",
+          "Why astronauts hate private companies and commercial spacecraft.",
+          "How to become a highly trained astronaut in a traditional way.",
+          "The history of Earth's atmosphere and gravity."
+        ],
+        "answer": 0,
+        "id": "READ_4_5_Q01"
+      },
+      {
+        "question": "What does the word \"it\" in the passage refer to?",
+        "options": [
+          "space tourism",
+          "zero gravity",
+          "the stunning view",
+          "a giant leap"
+        ],
+        "answer": 0,
+        "id": "READ_4_5_Q02"
+      },
+      {
+        "question": "The word \"breathtaking\" in the passage is closest in meaning to:",
+        "options": [
+          "extremely beautiful or amazing",
+          "very boring and normal",
+          "causing serious trouble breathing",
+          "very cheap and easy to find"
+        ],
+        "answer": 0,
+        "id": "READ_4_5_Q03"
+      },
+      {
+        "question": "What unique experience will space tourists have according to the text?",
+        "options": [
+          "Experiencing zero gravity and viewing Earth from above.",
+          "Driving the commercial spacecraft by themselves.",
+          "Living on another planet for many decades.",
+          "Meeting alien species outside the atmosphere."
+        ],
+        "answer": 0,
+        "id": "READ_4_5_Q04"
+      },
+      {
+        "question": "The word \"exclusive\" in the passage implies:",
+        "options": [
+          "limited to only a specific person or group of people",
+          "open and free for everyone in the world to join",
+          "incredibly cheap and popular among students",
+          "something that happens every single day"
+        ],
+        "answer": 0,
+        "id": "READ_4_5_Q05"
+      },
+      {
+        "question": "What can be inferred about the cost of space travel?",
+        "options": [
+          "It will likely become more affordable in the future as technology improves.",
+          "It will only get more expensive as time goes on.",
+          "Private companies want to make it free for everyone today.",
+          "Space tourism will be cheaper than regular airplane flights next year."
+        ],
+        "answer": 0,
+        "id": "READ_4_5_Q06"
+      }
+    ],
+    "passage": "For decades, traveling to space was an exclusive privilege for highly trained astronauts. However, space tourism is now becoming a reality. Private companies are developing commercial spacecraft designed to take paying passengers on short trips beyond Earth's atmosphere. Passengers will experience zero gravity and see the stunning view of our planet from above. Although it is currently extremely expensive and accessible only to the ultra-rich, experts predict that technological advancements will eventually lower the costs. This new frontier is breathtaking, marking a giant leap for the travel industry.",
+    "passageHtml": "<p>For decades, traveling to space was an exclusive privilege for highly trained astronauts. However, space tourism is now becoming a reality. Private companies are developing commercial spacecraft designed to take paying passengers on short trips beyond Earth&#x27;s atmosphere. Passengers will experience zero gravity and see the stunning view of our planet from above. Although <strong>it</strong> is currently extremely expensive and accessible only to the ultra-rich, experts predict that technological advancements will eventually lower the costs. This new frontier is <strong>breathtaking</strong>, marking a giant leap for the travel industry.</p>"
+  },
+  {
+    "id": "READ_5_1",
+    "topic": "Topic 5: Natural wonders",
+    "topicNumber": "5",
+    "title": "Bài 5.1: Natural wonders (Chủ đề: Rạn san hô Great Barrier)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The beauty of the Great Barrier Reef and the urgent need to protect it.",
+          "How to catch colorful fish and sea turtles in Australia.",
+          "The reasons why tourists should stop scuba diving completely.",
+          "The history of how the coral reef was built by humans."
+        ],
+        "answer": 0,
+        "id": "READ_5_1_Q01"
+      },
+      {
+        "question": "What does the word \"It\" in the passage refer to?",
+        "options": [
+          "The Great Barrier Reef",
+          "Outer space",
+          "The coast of Australia",
+          "Coral bleaching"
+        ],
+        "answer": 0,
+        "id": "READ_5_1_Q02"
+      },
+      {
+        "question": "The word \"biodiversity\" in the passage is closest in meaning to:",
+        "options": [
+          "a large variety of plant and animal species living in an environment",
+          "a dangerous disease that kills marine life",
+          "a type of modern scuba diving equipment",
+          "a massive wave caused by rising sea temperatures"
+        ],
+        "answer": 0,
+        "id": "READ_5_1_Q03"
+      },
+      {
+        "question": "According to the text, what is causing the coral to die?",
+        "options": [
+          "Climate change and rising sea temperatures.",
+          "The thousands of species of colorful fish.",
+          "Tourists taking too many photos underwater.",
+          "The lack of sunlight from outer space."
+        ],
+        "answer": 0,
+        "id": "READ_5_1_Q04"
+      },
+      {
+        "question": "The word \"vibrant\" in the passage implies:",
+        "options": [
+          "bright, colorful, and full of life",
+          "completely dark and very quiet",
+          "deeply polluted and dangerous",
+          "extremely cold and freezing"
+        ],
+        "answer": 0,
+        "id": "READ_5_1_Q05"
+      },
+      {
+        "question": "What can be inferred about the future of the Great Barrier Reef?",
+        "options": [
+          "Without human action against climate change, the reef will continue to suffer.",
+          "The reef will easily heal itself without any help from humans.",
+          "Coral bleaching is a natural process that makes the reef more beautiful.",
+          "Only Australian tourists are allowed to save the coral reef."
+        ],
+        "answer": 0,
+        "id": "READ_5_1_Q06"
+      }
+    ],
+    "passage": "The Great Barrier Reef, located off the coast of Australia, is one of the most stunning natural wonders on Earth. It is the largest coral reef system in the world, visible even from outer space. The reef is home to an incredible biodiversity, including thousands of species of colorful fish, sea turtles, and sharks. Every year, millions of tourists visit the site to scuba dive and experience its vibrant underwater life. However, this magnificent wonder is currently under threat. Climate change and rising sea temperatures are causing coral bleaching, which kills the coral. Protecting the reef requires immediate global efforts to reduce pollution and stop global warming.",
+    "passageHtml": "<p>The Great Barrier Reef, located off the coast of Australia, is one of the most stunning natural wonders on Earth. <strong>It</strong> is the largest coral reef system in the world, visible even from outer space. The reef is home to an incredible <strong>biodiversity</strong>, including thousands of species of colorful fish, sea turtles, and sharks. Every year, millions of tourists visit the site to scuba dive and experience its vibrant underwater life. However, this magnificent wonder is currently under threat. Climate change and rising sea temperatures are causing coral bleaching, which kills the coral. Protecting the reef requires immediate global efforts to reduce pollution and stop global warming.</p>"
+  },
+  {
+    "id": "READ_5_2",
+    "topic": "Topic 5: Natural wonders",
+    "topicNumber": "5",
+    "title": "Bài 5.2: Natural wonders (Chủ đề: Hẻm núi Grand Canyon)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The formation, beauty, and visitor experience of the Grand Canyon.",
+          "Why the Colorado River is the longest river in the United States.",
+          "How to build a boat to travel along dangerous rivers.",
+          "The negative effects of hiking down a vast gorge."
+        ],
+        "answer": 0,
+        "id": "READ_5_2_Q01"
+      },
+      {
+        "question": "What does the word \"they\" in the passage refer to?",
+        "options": [
+          "visitors",
+          "millions of years",
+          "colored landscapes",
+          "adventurous travelers"
+        ],
+        "answer": 0,
+        "id": "READ_5_2_Q02"
+      },
+      {
+        "question": "The word \"carved\" in the passage is closest in meaning to:",
+        "options": [
+          "cut into a surface to form an object or shape",
+          "painted with beautiful and bright colors",
+          "completely destroyed by an earthquake",
+          "built quickly using modern machinery"
+        ],
+        "answer": 0,
+        "id": "READ_5_2_Q03"
+      },
+      {
+        "question": "According to the passage, how was the Grand Canyon formed?",
+        "options": [
+          "By the continuous flow of the Colorado River over millions of years.",
+          "By a massive earthquake that split the ground in half.",
+          "By human construction projects in the United States.",
+          "By heavy rainfall that flooded the gorge overnight."
+        ],
+        "answer": 0,
+        "id": "READ_5_2_Q04"
+      },
+      {
+        "question": "The word \"vast\" in the passage implies:",
+        "options": [
+          "extremely large in area or size",
+          "incredibly small and narrow",
+          "covered in green trees and plants",
+          "filled with noisy wild animals"
+        ],
+        "answer": 0,
+        "id": "READ_5_2_Q05"
+      },
+      {
+        "question": "What can be inferred about the process of the Grand Canyon's creation?",
+        "options": [
+          "It took an incredibly long time for nature to complete this landscape.",
+          "The river stopped flowing as soon as the canyon was made.",
+          "The rocks were too soft to resist the water for even a year.",
+          "Humans helped the river carve the gorge faster."
+        ],
+        "answer": 0,
+        "id": "READ_5_2_Q06"
+      }
+    ],
+    "passage": "The Grand Canyon in the United States is widely considered one of the most spectacular landscapes on the planet. This vast gorge was created over millions of years by the continuous flow of the Colorado River, which slowly carved its way through the rock. The canyon is famous for its massive size and its beautifully colored landscape. When visitors stand at the edge of the canyon, they are often overwhelmed by its breathtaking depth and the silence of nature. Many adventurous travelers enjoy hiking down to the bottom or taking a boat ride along the river, experiencing the majesty of the natural world firsthand.",
+    "passageHtml": "<p>The Grand Canyon in the United States is widely considered one of the most spectacular landscapes on the planet. This <strong>vast</strong> gorge was created over millions of years by the continuous flow of the Colorado River, which slowly carved its way through the rock. The canyon is famous for its massive size and its beautifully colored landscape. When visitors stand at the edge of the canyon, <strong>they</strong> are often overwhelmed by its breathtaking depth and the silence of nature. Many adventurous travelers enjoy hiking down to the bottom or taking a boat ride along the river, experiencing the majesty of the natural world firsthand.</p>"
+  },
+  {
+    "id": "READ_5_3",
+    "topic": "Topic 5: Natural wonders",
+    "topicNumber": "5",
+    "title": "Bài 5.3: Natural wonders (Chủ đề: Đỉnh núi Everest)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The extreme challenges and incredible rewards of climbing Mount Everest.",
+          "Why violent storms only happen in the Himalayas.",
+          "The types of oxygen tanks used by professional mountain climbers.",
+          "How to avoid freezing temperatures while hiking."
+        ],
+        "answer": 0,
+        "id": "READ_5_3_Q01"
+      },
+      {
+        "question": "What does the word \"these\" in the passage refer to?",
+        "options": [
+          "freezing temperatures, violent storms, and a lack of oxygen",
+          "mountain climbers from all over the globe",
+          "decades of intense physical preparation",
+          "the sense of achievement and the magnificent view"
+        ],
+        "answer": 0,
+        "id": "READ_5_3_Q02"
+      },
+      {
+        "question": "The word \"summit\" in the passage is closest in meaning to:",
+        "options": [
+          "the highest point of a mountain",
+          "the freezing weather at the bottom",
+          "the oxygen tank used for breathing",
+          "the lowest valley in the Himalayas"
+        ],
+        "answer": 0,
+        "id": "READ_5_3_Q03"
+      },
+      {
+        "question": "Why is climbing Mount Everest considered dangerous according to the text?",
+        "options": [
+          "Because climbers face extreme weather and a severe lack of oxygen.",
+          "Because it is too crowded with tourists taking photos.",
+          "Because there are too many wild animals on the mountain.",
+          "Because the mountain is actually very easy to climb without training."
+        ],
+        "answer": 0,
+        "id": "READ_5_3_Q04"
+      },
+      {
+        "question": "The word \"conquering\" in the passage implies:",
+        "options": [
+          "overcoming a difficult challenge successfully",
+          "failing to reach a goal after trying hard",
+          "running away from a dangerous situation",
+          "complaining about the harsh weather conditions"
+        ],
+        "answer": 0,
+        "id": "READ_5_3_Q05"
+      },
+      {
+        "question": "What can be inferred about climbers who attempt to climb Everest?",
+        "options": [
+          "They must possess immense determination and physical strength.",
+          "They generally do not know about the risks before going.",
+          "They only climb the mountain to take a short walk.",
+          "They do not need oxygen because the air is very fresh."
+        ],
+        "answer": 0,
+        "id": "READ_5_3_Q06"
+      }
+    ],
+    "passage": "Mount Everest, located in the Himalayas, is the highest peak in the world. For decades, it has attracted mountain climbers from all over the globe who dream of reaching the summit. However, conquering Everest is one of the most difficult and dangerous challenges a human can face. The extreme altitudes bring freezing temperatures, violent storms, and a severe lack of oxygen. Because of these harsh conditions, climbers must undergo months of intense physical and mental preparation before attempting the journey. Despite the deadly risks, the sense of achievement and the magnificent view from the top of the world make it the ultimate goal for many adventurers.",
+    "passageHtml": "<p>Mount Everest, located in the Himalayas, is the highest peak in the world. For decades, it has attracted mountain climbers from all over the globe who dream of reaching the <strong>summit</strong>. However, conquering Everest is one of the most difficult and dangerous challenges a human can face. The extreme altitudes bring freezing temperatures, violent storms, and a severe lack of oxygen. Because of <strong>these</strong> harsh conditions, climbers must undergo months of intense physical and mental preparation before attempting the journey. Despite the deadly risks, the sense of achievement and the magnificent view from the top of the world make it the ultimate goal for many adventurers.</p>"
+  },
+  {
+    "id": "READ_5_4",
+    "topic": "Topic 5: Natural wonders",
+    "topicNumber": "5",
+    "title": "Bài 5.4: Natural wonders (Chủ đề: Bắc Cực Quang)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The scientific cause and the beautiful experience of viewing the Northern Lights.",
+          "How to create green and pink lights using electricity at home.",
+          "Why winter is the worst time to visit countries like Norway or Iceland.",
+          "The history of how the sun was formed by charged particles."
+        ],
+        "answer": 0,
+        "id": "READ_5_4_Q01"
+      },
+      {
+        "question": "What does the word \"they\" in the passage refer to?",
+        "options": [
+          "electrically charged particles from the sun",
+          "dancing waves of green, pink, and violet light",
+          "high-latitude countries like Norway and Iceland",
+          "travelers looking for an unforgettable experience"
+        ],
+        "answer": 0,
+        "id": "READ_5_4_Q02"
+      },
+      {
+        "question": "The word \"phenomenon\" in the passage is closest in meaning to:",
+        "options": [
+          "a remarkable or extraordinary natural event that can be observed",
+          "a highly dangerous storm that destroys snowy landscapes",
+          "a traditional festival celebrated in polar regions",
+          "an artificial light show created by modern technology"
+        ],
+        "answer": 0,
+        "id": "READ_5_4_Q03"
+      },
+      {
+        "question": "According to the text, what causes the colors of the Aurora Borealis?",
+        "options": [
+          "Charged particles from the sun colliding with gases in the Earth's atmosphere.",
+          "The reflection of green and pink snow on the dark winter night.",
+          "Giant lasers from high-latitude countries pointing at the sky.",
+          "The freezing temperatures in Norway, Iceland, and Canada."
+        ],
+        "answer": 0,
+        "id": "READ_5_4_Q04"
+      },
+      {
+        "question": "The word \"spectacular\" in the passage implies:",
+        "options": [
+          "beautiful in a dramatic and eye-catching way",
+          "completely boring and easily forgotten",
+          "very noisy and disturbing to the residents",
+          "extremely hard to understand scientifically"
+        ],
+        "answer": 0,
+        "id": "READ_5_4_Q05"
+      },
+      {
+        "question": "What can be inferred about the timing to see the Northern Lights?",
+        "options": [
+          "You need dark skies, which is why winter months are the best time to see them.",
+          "They are most visible during bright, sunny summer days.",
+          "You can see them anywhere in the world at any time of the year.",
+          "They only appear when the temperature is very warm."
+        ],
+        "answer": 0,
+        "id": "READ_5_4_Q06"
+      }
+    ],
+    "passage": "The Aurora Borealis, commonly known as the Northern Lights, is a breathtaking natural phenomenon that occurs in the polar regions. It paints the night sky with dancing waves of green, pink, and violet light. This magical display is actually caused by science: when electrically charged particles from the sun collide with gases in the Earth's atmosphere, they create these brilliant colors. To witness the Northern Lights, travelers must journey to high-latitude countries like Norway, Iceland, or Canada during the dark winter months. Seeing this spectacular light show in the middle of a snowy landscape is an unforgettable experience for anyone lucky enough to catch it.",
+    "passageHtml": "<p>The Aurora Borealis, commonly known as the Northern Lights, is a breathtaking natural <strong>phenomenon</strong> that occurs in the polar regions. It paints the night sky with dancing waves of green, pink, and violet light. This magical display is actually caused by science: when electrically charged particles from the sun collide with gases in the Earth&#x27;s atmosphere, <strong>they</strong> create these brilliant colors. To witness the Northern Lights, travelers must journey to high-latitude countries like Norway, Iceland, or Canada during the dark winter months. Seeing this spectacular light show in the middle of a snowy landscape is an unforgettable experience for anyone lucky enough to catch it.</p>"
+  },
+  {
+    "id": "READ_5_5",
+    "topic": "Topic 5: Natural wonders",
+    "topicNumber": "5",
+    "title": "Bài 5.5",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The beauty of Vietnam's natural wonders and the need to protect them.",
+          "How limestone islands are formed over millions of years.",
+          "The amount of money earned from Ha Long Bay.",
+          "Why human activities are always good for the environment."
+        ],
+        "answer": 0,
+        "id": "READ_5_5_Q01"
+      },
+      {
+        "question": "What does the word \"These\" in the passage refer to?",
+        "options": [
+          "limestone islands",
+          "millions of visitors",
+          "human activities",
+          "famous destinations"
+        ],
+        "answer": 0,
+        "id": "READ_5_5_Q02"
+      },
+      {
+        "question": "The word \"preserve\" in the passage is closest in meaning to:",
+        "options": [
+          "to protect something and keep it in good condition",
+          "to destroy something completely",
+          "to build new structures on the islands",
+          "to sell natural wonders for money"
+        ],
+        "answer": 0,
+        "id": "READ_5_5_Q03"
+      },
+      {
+        "question": "According to the passage, what is Son Doong Cave known for?",
+        "options": [
+          "Being the largest natural cave in the world.",
+          "Having thousands of limestone islands.",
+          "Being the most polluted cave in Vietnam.",
+          "Being a place where no one is allowed to visit."
+        ],
+        "answer": 0,
+        "id": "READ_5_5_Q04"
+      },
+      {
+        "question": "The word \"pristine\" in the passage implies:",
+        "options": [
+          "in its original, unspoiled condition",
+          "completely ruined by human activities",
+          "very crowded and noisy",
+          "filled with garbage and litter"
+        ],
+        "answer": 0,
+        "id": "READ_5_5_Q05"
+      },
+      {
+        "question": "Based on the passage, what warning can be inferred?",
+        "options": [
+          "Natural wonders can be severely damaged if people litter.",
+          "Ha Long Bay will disappear in a few years.",
+          "Exploring caves is too dangerous for most people.",
+          "Tourism has already ruined all natural wonders in Vietnam."
+        ],
+        "answer": 0,
+        "id": "READ_5_5_Q06"
+      }
+    ],
+    "passage": "Vietnam is home to many breathtaking natural wonders, attracting millions of visitors each year. One of the most famous destinations is Ha Long Bay, known for its thousands of limestone islands rising beautifully from the emerald water. These unique structures were formed over millions of years. Another incredible wonder is Son Doong Cave, the largest natural cave in the world. Exploring these places gives people a deep appreciation for the beauty of nature. However, it is vital to preserve these wonders, as human activities like littering can easily ruin their pristine condition.",
+    "passageHtml": "<p>Vietnam is home to many breathtaking natural wonders, attracting millions of visitors each year. One of the most famous destinations is Ha Long Bay, known for its thousands of limestone islands rising beautifully from the emerald water. <strong>These</strong> unique structures were formed over millions of years. Another incredible wonder is Son Doong Cave, the largest natural cave in the world. Exploring these places gives people a deep appreciation for the beauty of nature. However, it is vital to <strong>preserve</strong> these wonders, as human activities like littering can easily ruin their pristine condition.</p>"
+  },
+  {
+    "id": "READ_6_1",
+    "topic": "Topic 6: Career Choices / Future Jobs",
+    "topicNumber": "6",
+    "title": "Bài 6.1: Career Choices (Chủ đề: Tầm quan trọng của việc hiểu bản thân)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The importance of self-discovery and finding a career that matches one's passions.",
+          "Why traditional careers like medicine are the only good choices.",
+          "The history of earning a good salary in modern society.",
+          "How to force teenagers to pursue engineering careers."
+        ],
+        "answer": 0,
+        "id": "READ_6_1_Q01"
+      },
+      {
+        "question": "What does the word \"they\" in the passage refer to?",
+        "options": [
+          "students",
+          "experts",
+          "parents",
+          "traditional careers"
+        ],
+        "answer": 0,
+        "id": "READ_6_1_Q02"
+      },
+      {
+        "question": "The word \"Ultimately\" in the passage is closest in meaning to:",
+        "options": [
+          "in the end or finally",
+          "at the very beginning",
+          "without any doubt",
+          "completely uselessly"
+        ],
+        "answer": 0,
+        "id": "READ_6_1_Q03"
+      },
+      {
+        "question": "According to the passage, why do many teenagers feel pressured?",
+        "options": [
+          "Because their parents want them to pursue traditional careers.",
+          "Because they do not want to earn a good salary.",
+          "Because experts tell them to ignore their passions.",
+          "Because financial stability is impossible to achieve."
+        ],
+        "answer": 0,
+        "id": "READ_6_1_Q04"
+      },
+      {
+        "question": "The word \"pursue\" in the passage implies:",
+        "options": [
+          "to follow or try to achieve something",
+          "to ignore something completely",
+          "to run away from something",
+          "to laugh at something"
+        ],
+        "answer": 0,
+        "id": "READ_6_1_Q05"
+      },
+      {
+        "question": "What can be inferred from the passage about a fulfilling career?",
+        "options": [
+          "Personal happiness is just as important as a good salary when choosing a career.",
+          "Financial stability is the only thing that matters in a person's life.",
+          "Teenagers should always let their parents decide their careers.",
+          "Self-exploration is a complete waste of time."
+        ],
+        "answer": 0,
+        "id": "READ_6_1_Q06"
+      }
+    ],
+    "passage": "Choosing a career is one of the most significant decisions in a person's life. It is not just about earning a good salary; it is about finding a job that matches your passions and strengths. Many teenagers feel pressured by their parents to pursue traditional careers like medicine or engineering. However, experts advise that self-discovery should be the first step. By understanding what they truly enjoy doing, students can make better choices. Ultimately, a fulfilling career brings both financial stability and personal happiness, making the journey of self-exploration completely worth it.",
+    "passageHtml": "<p>Choosing a career is one of the most significant decisions in a person&#x27;s life. It is not just about earning a good salary; it is about finding a job that matches your passions and strengths. Many teenagers feel pressured by their parents to pursue traditional careers like medicine or engineering. However, experts advise that self-discovery should be the first step. By understanding what <strong>they</strong> truly enjoy doing, students can make better choices. <strong>Ultimately</strong>, a fulfilling career brings both financial stability and personal happiness, making the journey of self-exploration completely worth it.</p>"
+  },
+  {
+    "id": "READ_6_2",
+    "topic": "Topic 6: Career Choices / Future Jobs",
+    "topicNumber": "6",
+    "title": "Bài 6.2: Future Jobs (Chủ đề: Nghề nghiệp tương lai và Công nghệ)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The impact of technology on future jobs and the need for lifelong learning.",
+          "Why manual jobs will be the most popular jobs in the next decade.",
+          "How to build artificial intelligence and automation machines at home.",
+          "The reasons why creative thinking is no longer needed today."
+        ],
+        "answer": 0,
+        "id": "READ_6_2_Q01"
+      },
+      {
+        "question": "What does the word \"This\" in the passage refer to?",
+        "options": [
+          "The shift towards jobs requiring digital skills and creative thinking.",
+          "The rapid evolution of manual jobs.",
+          "The history of artificial intelligence.",
+          "The next decade of traditional education."
+        ],
+        "answer": 0,
+        "id": "READ_6_2_Q02"
+      },
+      {
+        "question": "The word \"mandatory\" in the passage is closest in meaning to:",
+        "options": [
+          "required by rules or extremely necessary",
+          "completely optional or a matter of choice",
+          "very useless and silly",
+          "highly confusing to understand"
+        ],
+        "answer": 0,
+        "id": "READ_6_2_Q03"
+      },
+      {
+        "question": "What types of jobs are expected to grow according to the passage?",
+        "options": [
+          "Jobs in data analysis, software development, and robotics.",
+          "Traditional manual jobs that exist today.",
+          "Jobs that do not require any digital skills.",
+          "Jobs that ignore artificial intelligence."
+        ],
+        "answer": 0,
+        "id": "READ_6_2_Q04"
+      },
+      {
+        "question": "The word \"evolving\" in the passage implies:",
+        "options": [
+          "changing and developing gradually over time",
+          "stopping completely without any progress",
+          "failing terribly in the global market",
+          "staying exactly the same forever"
+        ],
+        "answer": 0,
+        "id": "READ_6_2_Q05"
+      },
+      {
+        "question": "What can be inferred about future workers from the text?",
+        "options": [
+          "Workers who refuse to learn new technologies will struggle to find jobs.",
+          "Upgrading skill sets will be completely unnecessary in the future.",
+          "Artificial intelligence will eventually do all the creative thinking for us.",
+          "Lifelong learning is only meant for software developers."
+        ],
+        "answer": 0,
+        "id": "READ_6_2_Q06"
+      }
+    ],
+    "passage": "The job market is rapidly evolving due to advancements in artificial intelligence and automation. Many manual jobs that exist today might disappear in the next decade. Instead, the future will demand workers who possess strong digital skills and creative thinking. Jobs in data analysis, software development, and robotics are expected to grow significantly. This shift means that lifelong learning is no longer optional; it is mandatory. To stay competitive, young people must be willing to adapt to new technologies and continuously upgrade their skill sets throughout their careers.",
+    "passageHtml": "<p>The job market is rapidly evolving due to advancements in artificial intelligence and automation. Many manual jobs that exist today might disappear in the next decade. Instead, the future will demand workers who possess strong digital skills and creative thinking. Jobs in data analysis, software development, and robotics are expected to grow significantly. <strong>This</strong> shift means that lifelong learning is no longer optional; it is <strong>mandatory</strong>. To stay competitive, young people must be willing to adapt to new technologies and continuously upgrade their skill sets throughout their careers.</p>"
+  },
+  {
+    "id": "READ_6_3",
+    "topic": "Topic 6: Career Choices / Future Jobs",
+    "topicNumber": "6",
+    "title": "Bài 6.3: Career Choices (Chủ đề: Học nghề vs. Đại học)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The benefits of vocational training as a practical alternative to university.",
+          "Why traditional academic degrees are a complete waste of time.",
+          "How to become a plumber without any training.",
+          "The history of heavy student debts in modern society."
+        ],
+        "answer": 0,
+        "id": "READ_6_3_Q01"
+      },
+      {
+        "question": "What does the word \"They\" in the passage refer to?",
+        "options": [
+          "vocational courses",
+          "traditional academic degrees",
+          "young adults",
+          "specific trades"
+        ],
+        "answer": 0,
+        "id": "READ_6_3_Q02"
+      },
+      {
+        "question": "The word \"vocational\" in the passage is closest in meaning to:",
+        "options": [
+          "related to the skills and knowledge needed for a particular job",
+          "focused only on theoretical reading and writing",
+          "extremely expensive and taking a long time",
+          "completely useless for modern workplaces"
+        ],
+        "answer": 0,
+        "id": "READ_6_3_Q03"
+      },
+      {
+        "question": "What is a major advantage of vocational training mentioned in the text?",
+        "options": [
+          "It takes less time to complete and costs significantly less.",
+          "It forces students to take on heavy student debts.",
+          "It focuses entirely on traditional academic degrees.",
+          "It prevents students from entering the workforce quickly."
+        ],
+        "answer": 0,
+        "id": "READ_6_3_Q04"
+      },
+      {
+        "question": "The word \"perception\" in the passage implies:",
+        "options": [
+          "the way something is understood, interpreted, or thought about",
+          "the physical building of a university",
+          "the money paid for education and training",
+          "the traditional academic courses"
+        ],
+        "answer": 0,
+        "id": "READ_6_3_Q05"
+      },
+      {
+        "question": "What can be inferred about achieving career success?",
+        "options": [
+          "University is no longer the only way to achieve a successful career.",
+          "You can only be successful if you go to university.",
+          "Vocational training is only for people who are not smart.",
+          "Both pathways guarantee that students will never have any debt."
+        ],
+        "answer": 0,
+        "id": "READ_6_3_Q06"
+      }
+    ],
+    "passage": "For a long time, going to university was considered the only path to a successful career. However, this perception is changing. Vocational training and apprenticeships are becoming increasingly popular alternatives. These programs focus on practical skills and prepare students for specific trades, such as plumbing, electricity, or culinary arts. Unlike traditional academic degrees, vocational courses often take less time to complete and allow students to enter the workforce faster. They also cost significantly less, saving young adults from heavy student debt. It is clear that both academic and vocational pathways offer valuable opportunities for success.",
+    "passageHtml": "<p>For a long time, going to university was considered the only path to a successful career. However, this perception is changing. Vocational training and apprenticeships are becoming increasingly popular alternatives. These programs focus on practical skills and prepare students for specific trades, such as plumbing, electricity, or culinary arts. Unlike traditional academic degrees, vocational courses often take less time to complete and allow students to enter the workforce faster. <strong>They</strong> also cost significantly less, saving young adults from heavy student debt. It is clear that both academic and <strong>vocational</strong> pathways offer valuable opportunities for success.</p>"
+  },
+  {
+    "id": "READ_6_4",
+    "topic": "Topic 6: Career Choices / Future Jobs",
+    "topicNumber": "6",
+    "title": "Bài 6.4: Future Jobs (Chủ đề: Kỹ năng mềm trong công việc)",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The importance of soft skills in the workplace and how they complement qualifications.",
+          "Why technical skills are completely useless for employers today.",
+          "How to write a complex computer code quickly.",
+          "The reasons why high school clubs should be banned."
+        ],
+        "answer": 0,
+        "id": "READ_6_4_Q01"
+      },
+      {
+        "question": "What does the word \"he\" in the passage refer to?",
+        "options": [
+          "a candidate",
+          "an employer",
+          "a high school student",
+          "a group project"
+        ],
+        "answer": 0,
+        "id": "READ_6_4_Q02"
+      },
+      {
+        "question": "The word \"instill\" in the passage is closest in meaning to:",
+        "options": [
+          "to gradually but firmly establish an idea or attitude in a person's mind",
+          "to destroy something completely and quickly",
+          "to write a long and difficult software code",
+          "to reject someone applying for a job"
+        ],
+        "answer": 0,
+        "id": "READ_6_4_Q03"
+      },
+      {
+        "question": "According to the text, why might a brilliant coder be rejected by a company?",
+        "options": [
+          "Because he cannot work well with others.",
+          "Because he has too many right qualifications.",
+          "Because his technical skills are too good.",
+          "Because he participates in too many clubs."
+        ],
+        "answer": 0,
+        "id": "READ_6_4_Q04"
+      },
+      {
+        "question": "The word \"qualifications\" in the passage implies:",
+        "options": [
+          "the skills, qualities, or experience that make someone suitable for a job",
+          "the bad habits a person has during teamwork",
+          "the clubs and group projects high school students join",
+          "the emotional intelligence that cannot be taught"
+        ],
+        "answer": 0,
+        "id": "READ_6_4_Q05"
+      },
+      {
+        "question": "What can be inferred about preparing for future jobs?",
+        "options": [
+          "Developing teamwork and communication skills is just as vital as academic success.",
+          "Employers only care about degrees and never look at a person's attitude.",
+          "High school students should avoid group projects to focus on writing code.",
+          "Technical skills are much harder to teach than emotional intelligence."
+        ],
+        "answer": 0,
+        "id": "READ_6_4_Q06"
+      }
+    ],
+    "passage": "When applying for a job, having the right qualifications is important, but employers today are looking for more than just a degree. They place a high value on soft skills. These include communication, teamwork, problem-solving, and time management. A candidate might be brilliant at writing code, but if he cannot work well with others, the company will likely reject him. Technical skills can be taught, but a positive attitude and emotional intelligence are much harder to instill. Therefore, high school students should actively participate in clubs and group projects to develop these essential abilities early on.",
+    "passageHtml": "<p>When applying for a job, having the right qualifications is important, but employers today are looking for more than just a degree. They place a high value on soft skills. These include communication, teamwork, problem-solving, and time management. A candidate might be brilliant at writing code, but if <strong>he</strong> cannot work well with others, the company will likely reject him. Technical skills can be taught, but a positive attitude and emotional intelligence are much harder to <strong>instill</strong>. Therefore, high school students should actively participate in clubs and group projects to develop these essential abilities early on.</p>"
+  },
+  {
+    "id": "READ_6_5",
+    "topic": "Topic 6: Career Choices / Future Jobs",
+    "topicNumber": "6",
+    "title": "Bài 6.5",
+    "questions": [
+      {
+        "question": "What is the main idea of the passage?",
+        "options": [
+          "The changing job market and the skills needed for future career choices.",
+          "Why artificial intelligence is bad for students.",
+          "How to find a traditional job and stick with it for life.",
+          "The history of high school education."
+        ],
+        "answer": 0,
+        "id": "READ_6_5_Q01"
+      },
+      {
+        "question": "What does the word \"they\" in the passage refer to?",
+        "options": [
+          "Automation and artificial intelligence",
+          "High school students",
+          "Traditional roles",
+          "Technological advancements"
+        ],
+        "answer": 0,
+        "id": "READ_6_5_Q02"
+      },
+      {
+        "question": "The word \"indispensable\" in the passage is closest in meaning to:",
+        "options": [
+          "absolutely necessary",
+          "completely useless",
+          "easily replaced",
+          "somewhat helpful"
+        ],
+        "answer": 0,
+        "id": "READ_6_5_Q03"
+      },
+      {
+        "question": "Why is the job market changing rapidly today according to the passage?",
+        "options": [
+          "Because of technological advancements.",
+          "Because students are not making important decisions.",
+          "Because traditional roles are becoming more popular.",
+          "Because problem-solving is no longer needed."
+        ],
+        "answer": 0,
+        "id": "READ_6_5_Q04"
+      },
+      {
+        "question": "The word \"adapt\" in the passage implies:",
+        "options": [
+          "to adjust to new conditions successfully",
+          "to refuse any changes in the workplace",
+          "to quit a job immediately",
+          "to work the same way for life"
+        ],
+        "answer": 0,
+        "id": "READ_6_5_Q05"
+      },
+      {
+        "question": "What advice for high school students can be inferred from the text?",
+        "options": [
+          "Students should learn both digital and soft skills to prepare for the future.",
+          "Students should avoid learning about computers.",
+          "Students must choose only one job and never change it.",
+          "Soft skills are more important than finding any job."
+        ],
+        "answer": 0,
+        "id": "READ_6_5_Q06"
+      }
+    ],
+    "passage": "Making career choices is one of the most important decisions for high school students. In the past, people often chose a job and stuck with it for life. Today, the job market is changing rapidly due to technological advancements. Many future jobs will require workers to have strong digital skills and the ability to adapt to new situations. Automation and artificial intelligence might replace some traditional roles, but they will also create exciting new opportunities. Therefore, students need to focus on developing soft skills, such as problem-solving and teamwork, which are indispensable for future success.",
+    "passageHtml": "<p>Making career choices is one of the most important decisions for high school students. In the past, people often chose a job and stuck with it for life. Today, the job market is changing rapidly due to technological advancements. Many future jobs will require workers to have strong digital skills and the ability to adapt to new situations. Automation and artificial intelligence might replace some traditional roles, but <strong>they</strong> will also create exciting new opportunities. Therefore, students need to focus on developing soft skills, such as problem-solving and teamwork, which are <strong>indispensable</strong> for future success.</p>"
+  }
+]
