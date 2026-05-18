@@ -302,7 +302,7 @@ function renderQuestion(question, number) {
         return `
             <div class="question" data-category="${escapeHtml(question.categoryId || "")}">
                 <strong>Question ${number}:</strong> ${safeQuestion}
-                <div class="answer-line"><span>Answer:</span><span class="answer-blank"></span></div>
+                <div class="answer-line">Answer:</div>
             </div>
         `;
     }
